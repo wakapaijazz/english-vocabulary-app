@@ -238,16 +238,18 @@
     ],
     "examples": [
       {
-        "id": "w1008-e01",
-        "english": "The review panel described the school facilities as abysmal.",
-        "japanese": "審査委員会は対象を「ひどく悪い、最悪の」と評価した。",
-        "clozeTarget": "abysmal"
+        "id": "exp4-review-abysmal-1",
+        "english": "The restaurant's service was abysmal, so we left before ordering dessert.",
+        "japanese": "レストランのサービスはひどく、私たちはデザートを注文する前に店を出た。",
+        "clozeTarget": "abysmal",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1008-e02",
-        "english": "The team adopted a abysmal approach to a failed rescue plan.",
-        "japanese": "チームは課題に対して「ひどく悪い、最悪の」という方針を採用した。",
-        "clozeTarget": "abysmal"
+        "id": "exp4-review-abysmal-2",
+        "english": "After months of losses, the company's financial results were abysmal.",
+        "japanese": "何か月も赤字が続いた後、その会社の業績は惨憺たるものだった。",
+        "clozeTarget": "abysmal",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -269,16 +271,18 @@
     ],
     "examples": [
       {
-        "id": "w1009-e01",
-        "english": "The lecture examined acrimony in the context of a bitter election campaign.",
-        "japanese": "講義では「辛辣さ、敵意」という概念が取り上げられた。",
-        "clozeTarget": "acrimony"
+        "id": "exp4-review-acrimony-1",
+        "english": "The divorce negotiations ended without acrimony because both sides put their children first.",
+        "japanese": "双方が子どもを第一に考えたため、離婚協議は険悪にならずに終わった。",
+        "clozeTarget": "acrimony",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1009-e02",
-        "english": "A debate over acrimony changed the committee's policy on the negotiations.",
-        "japanese": "「辛辣さ、敵意」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "acrimony"
+        "id": "exp4-review-acrimony-2",
+        "english": "Years of acrimony between the rival clubs faded when their supporters organized a joint charity match.",
+        "japanese": "ライバル同士のクラブ間に長年あった敵意は、サポーターが合同の慈善試合を企画すると薄れていった。",
+        "clozeTarget": "acrimony",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -300,16 +304,18 @@
     ],
     "examples": [
       {
-        "id": "w1010-e01",
-        "english": "The review panel described the settlement as amicable.",
-        "japanese": "審査委員会は対象を「友好的な、円満な」と評価した。",
-        "clozeTarget": "amicable"
+        "id": "exp4-review-amicable-1",
+        "english": "The neighbors reached an amicable agreement about sharing the driveway.",
+        "japanese": "隣人たちは私道を共有することで円満に合意した。",
+        "clozeTarget": "amicable",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1010-e02",
-        "english": "The team adopted a amicable approach to a neighborly agreement.",
-        "japanese": "チームは課題に対して「友好的な、円満な」という方針を採用した。",
-        "clozeTarget": "amicable"
+        "id": "exp4-review-amicable-2",
+        "english": "Although their business partnership ended, the two designers remained amicable.",
+        "japanese": "事業上の提携は解消したものの、2人のデザイナーは友好的な関係を保った。",
+        "clozeTarget": "amicable",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -331,16 +337,18 @@
     ],
     "examples": [
       {
-        "id": "w1011-e01",
-        "english": "The review panel described the costume as anachronistic.",
-        "japanese": "審査委員会は対象を「時代錯誤の」と評価した。",
-        "clozeTarget": "anachronistic"
+        "id": "exp4-review-anachronistic-1",
+        "english": "Modern slang sounded anachronistic in a film set in the eighteenth century.",
+        "japanese": "18世紀を舞台にした映画では、現代の俗語が時代錯誤に聞こえた。",
+        "clozeTarget": "anachronistic",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1011-e02",
-        "english": "The team adopted a anachronistic approach to the museum display.",
-        "japanese": "チームは課題に対して「時代錯誤の」という方針を採用した。",
-        "clozeTarget": "anachronistic"
+        "id": "exp4-review-anachronistic-2",
+        "english": "Critics called the law anachronistic because it was written for a world without the internet.",
+        "japanese": "インターネットのない時代を前提に作られた法律だとして、批評家たちはそれを時代錯誤だと評した。",
+        "clozeTarget": "anachronistic",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -362,16 +370,18 @@
     ],
     "examples": [
       {
-        "id": "w1012-e01",
-        "english": "The review panel described the laboratory service as ancillary.",
-        "japanese": "審査委員会は対象を「補助的な、付随する」と評価した。",
-        "clozeTarget": "ancillary"
+        "id": "exp4-review-ancillary-1",
+        "english": "The hospital offers ancillary services such as counseling and transportation for patients' families.",
+        "japanese": "その病院は患者の家族にカウンセリングや送迎などの補助的なサービスを提供している。",
+        "clozeTarget": "ancillary",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1012-e02",
-        "english": "The team adopted a ancillary approach to the online materials.",
-        "japanese": "チームは課題に対して「補助的な、付随する」という方針を採用した。",
-        "clozeTarget": "ancillary"
+        "id": "exp4-review-ancillary-2",
+        "english": "The appendix contains ancillary data that supports the study's main findings.",
+        "japanese": "付録には研究の主な結論を裏付ける補足データが収められている。",
+        "clozeTarget": "ancillary",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -425,16 +435,18 @@
     ],
     "examples": [
       {
-        "id": "w1014-e01",
-        "english": "The researchers chose to antagonize the local residents.",
-        "japanese": "研究者たちは「敵に回す、反感を買う」という働きが起きる条件を調べた。",
-        "clozeTarget": "antagonize"
+        "id": "exp4-review-antagonize-1",
+        "english": "Correcting the host in front of every guest will only antagonize her.",
+        "japanese": "客の前でいちいち主人に訂正を加えても、反感を買うだけだ。",
+        "clozeTarget": "antagonize",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1014-e02",
-        "english": "During the hearing, the panel asked the witness to antagonize the opposing team.",
-        "japanese": "公聴会では「敵に回す、反感を買う」という行為の影響が議論された。",
-        "clozeTarget": "antagonize"
+        "id": "exp4-review-antagonize-2",
+        "english": "The new border rules antagonized residents who crossed the river daily for work.",
+        "japanese": "新しい国境規則は、毎日川を渡って通勤する住民の反感を買った。",
+        "clozeTarget": "antagonized",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -456,16 +468,18 @@
     ],
     "examples": [
       {
-        "id": "w1015-e01",
-        "english": "The review panel described the research assistant as assiduous.",
-        "japanese": "審査委員会は対象を「勤勉な、念入りな」と評価した。",
-        "clozeTarget": "assiduous"
+        "id": "exp4-review-assiduous-1",
+        "english": "Through assiduous practice, the young violinist mastered the difficult passage.",
+        "japanese": "その若いバイオリニストは熱心に練習を重ね、難しい楽節を弾きこなした。",
+        "clozeTarget": "assiduous",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1015-e02",
-        "english": "The team adopted a assiduous approach to her daily practice.",
-        "japanese": "チームは課題に対して「勤勉な、念入りな」という方針を採用した。",
-        "clozeTarget": "assiduous"
+        "id": "exp4-review-assiduous-2",
+        "english": "The archivist's assiduous cataloging made the century-old letters easy to find.",
+        "japanese": "その公文書館員が丹念に目録を作ったおかげで、100年前の手紙を簡単に見つけられるようになった。",
+        "clozeTarget": "assiduous",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -487,16 +501,18 @@
     ],
     "examples": [
       {
-        "id": "w1016-e01",
-        "english": "The lecture examined autonomy in the context of the island community.",
-        "japanese": "講義では「自治、自律」という概念が取り上げられた。",
-        "clozeTarget": "autonomy"
+        "id": "exp4-review-autonomy-1",
+        "english": "The island gained autonomy and began managing its schools and hospitals locally.",
+        "japanese": "その島は自治権を得て、学校や病院を自ら運営し始めた。",
+        "clozeTarget": "autonomy",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1016-e02",
-        "english": "A debate over autonomy changed the committee's policy on the patient's treatment choices.",
-        "japanese": "「自治、自律」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "autonomy"
+        "id": "exp4-review-autonomy-2",
+        "english": "Respecting a patient's autonomy means explaining the options before asking for consent.",
+        "japanese": "患者の自己決定権を尊重するには、同意を求める前に選択肢を説明する必要がある。",
+        "clozeTarget": "autonomy",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -518,16 +534,25 @@
     ],
     "examples": [
       {
-        "id": "w1017-e01",
-        "english": "The lecture examined barometer in the context of consumer confidence.",
-        "japanese": "講義では「指標、晴雨計」という概念が取り上げられた。",
-        "clozeTarget": "barometer"
+        "id": "exp4-review-barometer-1",
+        "english": "The barometer reading fell sharply before the storm reached the coast.",
+        "japanese": "嵐が海岸に到達する前に、気圧計の数値が急激に下がった。",
+        "clozeTarget": "barometer",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1017-e02",
-        "english": "A debate over barometer changed the committee's policy on public trust in institutions.",
-        "japanese": "「指標、晴雨計」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "barometer"
+        "id": "exp4-review-barometer-2",
+        "english": "Consumer confidence is often a barometer of the country's economic health.",
+        "japanese": "消費者の信頼感は、その国の経済状態を測る指標となることが多い。",
+        "clozeTarget": "barometer",
+        "sourceType": "reviewed"
+      },
+      {
+        "id": "exp4-review-barometer-3",
+        "english": "The number of vacant storefronts has become a barometer of the town's decline.",
+        "japanese": "空き店舗の数が、その町の衰退を示す指標になっている。",
+        "clozeTarget": "barometer",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -645,16 +670,18 @@
     ],
     "examples": [
       {
-        "id": "w1021-e01",
-        "english": "The researchers chose to belie the calm surface of the lake.",
-        "japanese": "研究者たちは「〜に反する、〜を偽る」という働きが起きる条件を調べた。",
-        "clozeTarget": "belie"
+        "id": "exp4-review-belie-1",
+        "english": "Her steady voice belied the fear she felt during the emergency landing.",
+        "japanese": "彼女の落ち着いた声からは、緊急着陸の際に感じていた恐怖がうかがえなかった。",
+        "clozeTarget": "belied",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1021-e02",
-        "english": "During the hearing, the panel asked the witness to belie his cheerful smile.",
-        "japanese": "公聴会では「〜に反する、〜を偽る」という行為の影響が議論された。",
-        "clozeTarget": "belie"
+        "id": "exp4-review-belie-2",
+        "english": "The quiet exterior of the workshop belies the noisy machinery inside.",
+        "japanese": "工房の静かな外観からは、中にある機械の騒々しさは想像できない。",
+        "clozeTarget": "belies",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -676,16 +703,18 @@
     ],
     "examples": [
       {
-        "id": "w1022-e01",
-        "english": "The review panel described the speaker's tone as belligerent.",
-        "japanese": "審査委員会は対象を「好戦的な、敵意のある」と評価した。",
-        "clozeTarget": "belligerent"
+        "id": "exp4-review-belligerent-1",
+        "english": "A belligerent customer shouted at the cashier over a minor delay.",
+        "japanese": "好戦的な客が、わずかな遅れをめぐってレジ係に怒鳴った。",
+        "clozeTarget": "belligerent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1022-e02",
-        "english": "The team adopted a belligerent approach to the online comments.",
-        "japanese": "チームは課題に対して「好戦的な、敵意のある」という方針を採用した。",
-        "clozeTarget": "belligerent"
+        "id": "exp4-review-belligerent-2",
+        "english": "The ambassador's belligerent remarks made a peaceful settlement harder to reach.",
+        "japanese": "大使の敵対的な発言によって、平和的な解決はいっそう難しくなった。",
+        "clozeTarget": "belligerent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -707,16 +736,18 @@
     ],
     "examples": [
       {
-        "id": "w1023-e01",
-        "english": "The researchers chose to bifurcate the river.",
-        "japanese": "研究者たちは「二分する、分岐する」という働きが起きる条件を調べた。",
-        "clozeTarget": "bifurcate"
+        "id": "exp4-review-bifurcate-1",
+        "english": "Beyond the old bridge, the trail begins to bifurcate around a stand of pine trees.",
+        "japanese": "古い橋を越えると、道は松林を挟んで二手に分かれ始める。",
+        "clozeTarget": "bifurcate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1023-e02",
-        "english": "During the hearing, the panel asked the witness to bifurcate the discussion.",
-        "japanese": "公聴会では「二分する、分岐する」という行為の影響が議論された。",
-        "clozeTarget": "bifurcate"
+        "id": "exp4-review-bifurcate-2",
+        "english": "The debate may bifurcate into two separate discussions about cost and privacy.",
+        "japanese": "その議論は費用とプライバシーをめぐる2つの話し合いに分かれるかもしれない。",
+        "clozeTarget": "bifurcate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -769,16 +800,18 @@
     ],
     "examples": [
       {
-        "id": "w1025-e01",
-        "english": "The researchers chose to circumvent the new security measure.",
-        "japanese": "研究者たちは「回避する、迂回する」という働きが起きる条件を調べた。",
-        "clozeTarget": "circumvent"
+        "id": "exp4-review-circumvent-1",
+        "english": "The smugglers tried to circumvent the checkpoint by taking a narrow mountain road.",
+        "japanese": "密輸業者たちは細い山道を通って検問所を回避しようとした。",
+        "clozeTarget": "circumvent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1025-e02",
-        "english": "During the hearing, the panel asked the witness to circumvent the traffic jam.",
-        "japanese": "公聴会では「回避する、迂回する」という行為の影響が議論された。",
-        "clozeTarget": "circumvent"
+        "id": "exp4-review-circumvent-2",
+        "english": "Rather than circumvent the safety rules, the engineers redesigned the machine.",
+        "japanese": "安全規則をすり抜けるのではなく、技術者たちは機械を設計し直した。",
+        "clozeTarget": "circumvent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -864,16 +897,18 @@
     ],
     "examples": [
       {
-        "id": "w1028-e01",
-        "english": "The review panel described the lawyer's argument as cogent.",
-        "japanese": "審査委員会は対象を「説得力のある」と評価した。",
-        "clozeTarget": "cogent"
+        "id": "exp4-review-cogent-1",
+        "english": "The lawyer made a cogent case for reopening the investigation.",
+        "japanese": "その弁護士は捜査の再開を求める説得力のある主張をした。",
+        "clozeTarget": "cogent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1028-e02",
-        "english": "The team adopted a cogent approach to a concise explanation.",
-        "japanese": "チームは課題に対して「説得力のある」という方針を採用した。",
-        "clozeTarget": "cogent"
+        "id": "exp4-review-cogent-2",
+        "english": "Her cogent explanation helped the council understand why the bridge needed repairs.",
+        "japanese": "彼女の明快で説得力のある説明によって、議会は橋の修理が必要な理由を理解できた。",
+        "clozeTarget": "cogent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -895,16 +930,18 @@
     ],
     "examples": [
       {
-        "id": "w1029-e01",
-        "english": "The review panel described the reward as commensurate.",
-        "japanese": "審査委員会は対象を「釣り合った、相応の」と評価した。",
-        "clozeTarget": "commensurate"
+        "id": "exp4-review-commensurate-1",
+        "english": "The salary should be commensurate with the responsibilities of the position.",
+        "japanese": "給与はその職務の責任に見合った額であるべきだ。",
+        "clozeTarget": "commensurate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1029-e02",
-        "english": "The team adopted a commensurate approach to the responsibility.",
-        "japanese": "チームは課題に対して「釣り合った、相応の」という方針を採用した。",
-        "clozeTarget": "commensurate"
+        "id": "exp4-review-commensurate-2",
+        "english": "The judge imposed a penalty commensurate with the damage caused by the company.",
+        "japanese": "裁判官は、会社が与えた損害に相応する罰を科した。",
+        "clozeTarget": "commensurate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -926,16 +963,18 @@
     ],
     "examples": [
       {
-        "id": "w1030-e01",
-        "english": "The lecture examined complacency in the context of the team's early success.",
-        "japanese": "講義では「自己満足、慢心」という概念が取り上げられた。",
-        "clozeTarget": "complacency"
+        "id": "exp4-review-complacency-1",
+        "english": "A string of easy victories led to complacency, and the team stopped practicing seriously.",
+        "japanese": "楽勝が続いて慢心が生まれ、チームは真剣に練習しなくなった。",
+        "clozeTarget": "complacency",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1030-e02",
-        "english": "A debate over complacency changed the committee's policy on the safety inspection.",
-        "japanese": "「自己満足、慢心」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "complacency"
+        "id": "exp4-review-complacency-2",
+        "english": "The safety officer warned that complacency around familiar machinery can cause accidents.",
+        "japanese": "安全担当者は、使い慣れた機械への油断が事故につながると警告した。",
+        "clozeTarget": "complacency",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -957,16 +996,18 @@
     ],
     "examples": [
       {
-        "id": "w1031-e01",
-        "english": "The researchers chose to contravene the building code.",
-        "japanese": "研究者たちは「違反する、反する」という働きが起きる条件を調べた。",
-        "clozeTarget": "contravene"
+        "id": "exp4-review-contravene-1",
+        "english": "The factory's plan to dump waste into the river would contravene environmental law.",
+        "japanese": "工場が廃棄物を川に流す計画は、環境法に違反することになる。",
+        "clozeTarget": "contravene",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1031-e02",
-        "english": "During the hearing, the panel asked the witness to contravene the terms of the agreement.",
-        "japanese": "公聴会では「違反する、反する」という行為の影響が議論された。",
-        "clozeTarget": "contravene"
+        "id": "exp4-review-contravene-2",
+        "english": "A clause that contravenes the constitution cannot be enforced by the courts.",
+        "japanese": "憲法に反する条項を裁判所が執行することはできない。",
+        "clozeTarget": "contravenes",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1020,16 +1061,18 @@
     ],
     "examples": [
       {
-        "id": "w1033-e01",
-        "english": "The lecture examined credence in the context of the witness's account.",
-        "japanese": "講義では「信用、信憑性」という概念が取り上げられた。",
-        "clozeTarget": "credence"
+        "id": "exp4-review-credence-1",
+        "english": "The matching fingerprints lent credence to the witness's account.",
+        "japanese": "一致した指紋が、目撃者の証言に信憑性を与えた。",
+        "clozeTarget": "credence",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1033-e02",
-        "english": "A debate over credence changed the committee's policy on the rumor.",
-        "japanese": "「信用、信憑性」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "credence"
+        "id": "exp4-review-credence-2",
+        "english": "Few scientists gave credence to the claim that the device could predict earthquakes.",
+        "japanese": "その装置が地震を予測できるという主張を信じる科学者はほとんどいなかった。",
+        "clozeTarget": "credence",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1051,16 +1094,18 @@
     ],
     "examples": [
       {
-        "id": "w1034-e01",
-        "english": "The lecture examined dearth in the context of affordable housing.",
-        "japanese": "講義では「不足、欠乏」という概念が取り上げられた。",
-        "clozeTarget": "dearth"
+        "id": "exp4-review-dearth-1",
+        "english": "A dearth of nurses forced the rural clinic to shorten its opening hours.",
+        "japanese": "看護師不足のため、その地方の診療所は診療時間を短縮せざるを得なかった。",
+        "clozeTarget": "dearth",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1034-e02",
-        "english": "A debate over dearth changed the committee's policy on skilled engineers.",
-        "japanese": "「不足、欠乏」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "dearth"
+        "id": "exp4-review-dearth-2",
+        "english": "The region's dearth of rainfall has left several reservoirs nearly empty.",
+        "japanese": "その地域では雨が不足し、いくつもの貯水池がほぼ空になった。",
+        "clozeTarget": "dearth",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1082,16 +1127,18 @@
     ],
     "examples": [
       {
-        "id": "w1035-e01",
-        "english": "The lecture examined decorum in the context of the courtroom.",
-        "japanese": "講義では「礼儀正しさ、品位」という概念が取り上げられた。",
-        "clozeTarget": "decorum"
+        "id": "exp4-review-decorum-1",
+        "english": "The teacher reminded the audience to maintain decorum during the student performances.",
+        "japanese": "教師は、生徒の発表中は礼儀を守るよう観客に念を押した。",
+        "clozeTarget": "decorum",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1035-e02",
-        "english": "A debate over decorum changed the committee's policy on a formal dinner.",
-        "japanese": "「礼儀正しさ、品位」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "decorum"
+        "id": "exp4-review-decorum-2",
+        "english": "Even during the heated debate, the candidates observed decorum and let each other speak.",
+        "japanese": "激しい討論の最中でも、候補者たちは礼節を保ち、互いに発言させた。",
+        "clozeTarget": "decorum",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1113,16 +1160,18 @@
     ],
     "examples": [
       {
-        "id": "w1036-e01",
-        "english": "The researchers chose to demarcate the two farming areas.",
-        "japanese": "研究者たちは「境界を定める」という働きが起きる条件を調べた。",
-        "clozeTarget": "demarcate"
+        "id": "exp4-review-demarcate-1",
+        "english": "A line of white stones demarcates the boundary between the two farms.",
+        "japanese": "白い石の列が2つの農場の境界を示している。",
+        "clozeTarget": "demarcates",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1036-e02",
-        "english": "During the hearing, the panel asked the witness to demarcate the responsibilities of each department.",
-        "japanese": "公聴会では「境界を定める」という行為の影響が議論された。",
-        "clozeTarget": "demarcate"
+        "id": "exp4-review-demarcate-2",
+        "english": "The treaty demarcated the two countries' territories along the river.",
+        "japanese": "その条約は川沿いに両国の領土の境界を定めた。",
+        "clozeTarget": "demarcated",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1144,16 +1193,18 @@
     ],
     "examples": [
       {
-        "id": "w1037-e01",
-        "english": "The researchers chose to denounce the minister's remarks.",
-        "japanese": "研究者たちは「公然と非難する」という働きが起きる条件を調べた。",
-        "clozeTarget": "denounce"
+        "id": "exp4-review-denounce-1",
+        "english": "The mayor publicly denounced the attack on the community center.",
+        "japanese": "市長は公民館への襲撃を公然と非難した。",
+        "clozeTarget": "denounced",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1037-e02",
-        "english": "During the hearing, the panel asked the witness to denounce the use of child labor.",
-        "japanese": "公聴会では「公然と非難する」という行為の影響が議論された。",
-        "clozeTarget": "denounce"
+        "id": "exp4-review-denounce-2",
+        "english": "Several artists denounced the censorship by displaying blank canvases.",
+        "japanese": "数人の芸術家は、何も描かれていないキャンバスを展示して検閲を非難した。",
+        "clozeTarget": "denounced",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1175,16 +1226,18 @@
     ],
     "examples": [
       {
-        "id": "w1038-e01",
-        "english": "The review panel described the losing team as despondent.",
-        "japanese": "審査委員会は対象を「意気消沈した」と評価した。",
-        "clozeTarget": "despondent"
+        "id": "exp4-review-despondent-1",
+        "english": "Maya felt despondent after her scholarship application was rejected.",
+        "japanese": "奨学金の申請を却下され、マヤはすっかり落ち込んだ。",
+        "clozeTarget": "despondent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1038-e02",
-        "english": "The team adopted a despondent approach to the unemployed workers.",
-        "japanese": "チームは課題に対して「意気消沈した」という方針を採用した。",
-        "clozeTarget": "despondent"
+        "id": "exp4-review-despondent-2",
+        "english": "The farmer grew despondent when a second season of drought ruined the crops.",
+        "japanese": "干ばつで2年続けて作物がだめになり、農家の人は気落ちした。",
+        "clozeTarget": "despondent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1206,16 +1259,18 @@
     ],
     "examples": [
       {
-        "id": "w1039-e01",
-        "english": "The lecture examined dichotomy in the context of nature and technology.",
-        "japanese": "講義では「二分法、二律背反」という概念が取り上げられた。",
-        "clozeTarget": "dichotomy"
+        "id": "exp4-review-dichotomy-1",
+        "english": "The essay challenges the false dichotomy between economic growth and environmental protection.",
+        "japanese": "その論文は、経済成長と環境保護を二者択一とする誤った考えに異議を唱えている。",
+        "clozeTarget": "dichotomy",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1039-e02",
-        "english": "A debate over dichotomy changed the committee's policy on freedom and security.",
-        "japanese": "「二分法、二律背反」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "dichotomy"
+        "id": "exp4-review-dichotomy-2",
+        "english": "The novel explores the dichotomy between the public image of the singer and her private life.",
+        "japanese": "その小説は、歌手の公的なイメージと私生活との対照を掘り下げている。",
+        "clozeTarget": "dichotomy",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1237,16 +1292,18 @@
     ],
     "examples": [
       {
-        "id": "w1040-e01",
-        "english": "The lecture examined discrepancy in the context of the two financial reports.",
-        "japanese": "講義では「食い違い、相違」という概念が取り上げられた。",
-        "clozeTarget": "discrepancy"
+        "id": "exp4-review-discrepancy-1",
+        "english": "The accountant found a discrepancy between the receipt and the amount entered in the ledger.",
+        "japanese": "会計係は、領収書の金額と帳簿に記入された金額の食い違いを見つけた。",
+        "clozeTarget": "discrepancy",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1040-e02",
-        "english": "A debate over discrepancy changed the committee's policy on the witness statements.",
-        "japanese": "「食い違い、相違」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "discrepancy"
+        "id": "exp4-review-discrepancy-2",
+        "english": "A discrepancy in the witnesses' descriptions led investigators to check the station cameras.",
+        "japanese": "目撃者の説明に食い違いがあったため、捜査員は駅のカメラを確認した。",
+        "clozeTarget": "discrepancy",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1268,16 +1325,18 @@
     ],
     "examples": [
       {
-        "id": "w1041-e01",
-        "english": "The review panel described the accounting error as egregious.",
-        "japanese": "審査委員会は対象を「甚だしい、目に余る」と評価した。",
-        "clozeTarget": "egregious"
+        "id": "exp4-review-egregious-1",
+        "english": "The referee's egregious error changed the result of the championship game.",
+        "japanese": "審判の目に余る誤審が、選手権決勝の結果を変えてしまった。",
+        "clozeTarget": "egregious",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1041-e02",
-        "english": "The team adopted a egregious approach to the referee's mistake.",
-        "japanese": "チームは課題に対して「甚だしい、目に余る」という方針を採用した。",
-        "clozeTarget": "egregious"
+        "id": "exp4-review-egregious-2",
+        "english": "The audit uncovered an egregious breach of patient privacy at the clinic.",
+        "japanese": "監査によって、その診療所で患者のプライバシーがひどく侵害されていたことが明らかになった。",
+        "clozeTarget": "egregious",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1331,16 +1390,18 @@
     ],
     "examples": [
       {
-        "id": "w1043-e01",
-        "english": "The lecture examined enigma in the context of the vanished manuscript.",
-        "japanese": "講義では「謎、不可解なもの」という概念が取り上げられた。",
-        "clozeTarget": "enigma"
+        "id": "exp4-review-enigma-1",
+        "english": "The identity of the anonymous donor remained an enigma for decades.",
+        "japanese": "匿名の寄付者が誰なのかは、何十年もの間謎のままだった。",
+        "clozeTarget": "enigma",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1043-e02",
-        "english": "A debate over enigma changed the committee's policy on the inventor's private life.",
-        "japanese": "「謎、不可解なもの」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "enigma"
+        "id": "exp4-review-enigma-2",
+        "english": "To archaeologists, the symbols carved into the stone are still an enigma.",
+        "japanese": "考古学者にとって、その石に刻まれた記号はいまだに不可解な謎だ。",
+        "clozeTarget": "enigma",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1426,16 +1487,18 @@
     ],
     "examples": [
       {
-        "id": "w1046-e01",
-        "english": "The lecture examined epitome in the context of a patient leader.",
-        "japanese": "講義では「典型、縮図」という概念が取り上げられた。",
-        "clozeTarget": "epitome"
+        "id": "exp4-review-epitome-1",
+        "english": "With its quiet gardens and carved wooden screens, the inn is the epitome of traditional design.",
+        "japanese": "静かな庭園と彫刻を施した木の格子を備えたその宿は、伝統的な意匠の典型だ。",
+        "clozeTarget": "epitome",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1046-e02",
-        "english": "A debate over epitome changed the committee's policy on the coastal town's charm.",
-        "japanese": "「典型、縮図」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "epitome"
+        "id": "exp4-review-epitome-2",
+        "english": "Her patience with the frightened child made her the epitome of a caring teacher.",
+        "japanese": "おびえた子どもに辛抱強く接する彼女は、思いやりのある教師の典型だった。",
+        "clozeTarget": "epitome",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1489,16 +1552,18 @@
     ],
     "examples": [
       {
-        "id": "w1048-e01",
-        "english": "The review panel described the temporary measure as expedient.",
-        "japanese": "審査委員会は対象を「便宜的な、得策の」と評価した。",
-        "clozeTarget": "expedient"
+        "id": "exp4-review-expedient-1",
+        "english": "The organizers chose the expedient option of moving the concert indoors when rain began.",
+        "japanese": "雨が降り始めると、主催者たちはコンサートを屋内へ移すのが手っ取り早いと判断した。",
+        "clozeTarget": "expedient",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1048-e02",
-        "english": "The team adopted a expedient approach to a quick compromise.",
-        "japanese": "チームは課題に対して「便宜的な、得策の」という方針を採用した。",
-        "clozeTarget": "expedient"
+        "id": "exp4-review-expedient-2",
+        "english": "A temporary patch may be expedient, but the leaking roof still needs proper repairs.",
+        "japanese": "応急処置は当面の解決策にはなるかもしれないが、雨漏りする屋根はきちんと修理する必要がある。",
+        "clozeTarget": "expedient",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1520,16 +1585,18 @@
     ],
     "examples": [
       {
-        "id": "w1049-e01",
-        "english": "The researchers chose to extrapolate future demand.",
-        "japanese": "研究者たちは「推定する、推論する」という働きが起きる条件を調べた。",
-        "clozeTarget": "extrapolate"
+        "id": "exp4-review-extrapolate-1",
+        "english": "Researchers should not extrapolate from one unusually warm winter to predict a permanent climate pattern.",
+        "japanese": "研究者は、異常に暖かかった冬が1度あっただけで、恒常的な気候の傾向を推定すべきではない。",
+        "clozeTarget": "extrapolate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1049-e02",
-        "english": "During the hearing, the panel asked the witness to extrapolate the likely cost of repairs.",
-        "japanese": "公聴会では「推定する、推論する」という行為の影響が議論された。",
-        "clozeTarget": "extrapolate"
+        "id": "exp4-review-extrapolate-2",
+        "english": "The theater manager extrapolated next season's likely attendance from five years of ticket sales.",
+        "japanese": "劇場の支配人は、5年分のチケット販売数から次のシーズンの来場者数を推定した。",
+        "clozeTarget": "extrapolated",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1551,16 +1618,18 @@
     ],
     "examples": [
       {
-        "id": "w1050-e01",
-        "english": "The review panel described the advertisement's claim as fallacious.",
-        "japanese": "審査委員会は対象を「誤った、論理的に誤りのある」と評価した。",
-        "clozeTarget": "fallacious"
+        "id": "exp4-review-fallacious-1",
+        "english": "The argument is fallacious because it assumes that one event caused the other.",
+        "japanese": "一方の出来事がもう一方を引き起こしたと決めつけているため、その議論は誤っている。",
+        "clozeTarget": "fallacious",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1050-e02",
-        "english": "The team adopted a fallacious approach to the assumption.",
-        "japanese": "チームは課題に対して「誤った、論理的に誤りのある」という方針を採用した。",
-        "clozeTarget": "fallacious"
+        "id": "exp4-review-fallacious-2",
+        "english": "A fallacious comparison between two very different studies weakened the report.",
+        "japanese": "大きく異なる2つの研究を誤って比較したため、報告書の説得力が弱まった。",
+        "clozeTarget": "fallacious",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1582,16 +1651,18 @@
     ],
     "examples": [
       {
-        "id": "w1051-e01",
-        "english": "The review panel described the proofreader as fastidious.",
-        "japanese": "審査委員会は対象を「細部にこだわる、潔癖な」と評価した。",
-        "clozeTarget": "fastidious"
+        "id": "exp4-review-fastidious-1",
+        "english": "The chef is fastidious about keeping each knife clean and sharply honed.",
+        "japanese": "そのシェフは、包丁を一本ずつ清潔にし、鋭く研いでおくことに細心の注意を払う。",
+        "clozeTarget": "fastidious",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1051-e02",
-        "english": "The team adopted a fastidious approach to the chef's preparation.",
-        "japanese": "チームは課題に対して「細部にこだわる、潔癖な」という方針を採用した。",
-        "clozeTarget": "fastidious"
+        "id": "exp4-review-fastidious-2",
+        "english": "A fastidious collector inspected the stitching before buying the vintage coat.",
+        "japanese": "細部まで気にかける収集家は、その古着のコートを買う前に縫い目を調べた。",
+        "clozeTarget": "fastidious",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1773,16 +1844,18 @@
     ],
     "examples": [
       {
-        "id": "w1057-e01",
-        "english": "The researchers chose to garner the proposal.",
-        "japanese": "研究者たちは「獲得する、集める」という働きが起きる条件を調べた。",
-        "clozeTarget": "garner"
+        "id": "exp4-review-garner-1",
+        "english": "The documentary garnered praise at several international film festivals.",
+        "japanese": "そのドキュメンタリーは、いくつもの国際映画祭で称賛を集めた。",
+        "clozeTarget": "garnered",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1057-e02",
-        "english": "During the hearing, the panel asked the witness to garner the young athlete.",
-        "japanese": "公聴会では「獲得する、集める」という行為の影響が議論された。",
-        "clozeTarget": "garner"
+        "id": "exp4-review-garner-2",
+        "english": "The petition has garnered more than ten thousand signatures in a week.",
+        "japanese": "その請願は1週間で1万を超える署名を集めた。",
+        "clozeTarget": "garnered",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1804,16 +1877,18 @@
     ],
     "examples": [
       {
-        "id": "w1058-e01",
-        "english": "The review panel described the development plan as grandiose.",
-        "japanese": "審査委員会は対象を「壮大すぎる、誇大な」と評価した。",
-        "clozeTarget": "grandiose"
+        "id": "exp4-review-grandiose-1",
+        "english": "The developer's grandiose plan for a glass tower collapsed when funding disappeared.",
+        "japanese": "資金がなくなると、開発業者の壮大すぎるガラス張りの高層ビル計画は頓挫した。",
+        "clozeTarget": "grandiose",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1058-e02",
-        "english": "The team adopted a grandiose approach to the mayor's promise.",
-        "japanese": "チームは課題に対して「壮大すぎる、誇大な」という方針を採用した。",
-        "clozeTarget": "grandiose"
+        "id": "exp4-review-grandiose-2",
+        "english": "A grandiose marble lobby made the small hotel feel like a palace.",
+        "japanese": "大理石を使った豪華すぎるロビーのせいで、その小さなホテルは宮殿のように感じられた。",
+        "clozeTarget": "grandiose",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1835,16 +1910,25 @@
     ],
     "examples": [
       {
-        "id": "w1059-e01",
-        "english": "The review panel described the violent scene as gratuitous.",
-        "japanese": "審査委員会は対象を「不必要な、無料の」と評価した。",
-        "clozeTarget": "gratuitous"
+        "id": "exp4-review-gratuitous-1",
+        "english": "The director removed the gratuitous violence that added nothing to the story.",
+        "japanese": "監督は、物語に何の意味も加えない不必要な暴力描写を削った。",
+        "clozeTarget": "gratuitous",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1059-e02",
-        "english": "The team adopted a gratuitous approach to the additional criticism.",
-        "japanese": "チームは課題に対して「不必要な、無料の」という方針を採用した。",
-        "clozeTarget": "gratuitous"
+        "id": "exp4-review-gratuitous-2",
+        "english": "The comedian apologized for a gratuitous insult aimed at a volunteer in the front row.",
+        "japanese": "そのコメディアンは、最前列のボランティアに向けた無用な侮辱について謝罪した。",
+        "clozeTarget": "gratuitous",
+        "sourceType": "reviewed"
+      },
+      {
+        "id": "exp4-review-gratuitous-3",
+        "english": "The lawyer offered gratuitous legal services to families facing eviction.",
+        "japanese": "その弁護士は、立ち退きに直面する家族に無料で法律相談を提供した。",
+        "clozeTarget": "gratuitous",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1866,16 +1950,18 @@
     ],
     "examples": [
       {
-        "id": "w1060-e01",
-        "english": "The review panel described the archive system as haphazard.",
-        "japanese": "審査委員会は対象を「無計画な、場当たり的な」と評価した。",
-        "clozeTarget": "haphazard"
+        "id": "exp4-review-haphazard-1",
+        "english": "The haphazard arrangement of the cables created a tripping hazard backstage.",
+        "japanese": "ケーブルが無造作に置かれていたため、舞台裏でつまずく危険が生じた。",
+        "clozeTarget": "haphazard",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1060-e02",
-        "english": "The team adopted a haphazard approach to the placement of the boxes.",
-        "japanese": "チームは課題に対して「無計画な、場当たり的な」という方針を採用した。",
-        "clozeTarget": "haphazard"
+        "id": "exp4-review-haphazard-2",
+        "english": "A haphazard search of the files missed the only document that mattered.",
+        "japanese": "ファイルを手当たり次第に探したため、肝心の書類を見落とした。",
+        "clozeTarget": "haphazard",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1897,16 +1983,25 @@
     ],
     "examples": [
       {
-        "id": "w1061-e01",
-        "english": "The review panel described the governor as incumbent.",
-        "japanese": "審査委員会は対象を「現職の、義務として必要な」と評価した。",
-        "clozeTarget": "incumbent"
+        "id": "exp4-review-incumbent-1",
+        "english": "The incumbent senator narrowly won another term after a long recount.",
+        "japanese": "長い再集計の末、現職の上院議員は僅差で再選された。",
+        "clozeTarget": "incumbent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1061-e02",
-        "english": "The team adopted a incumbent approach to the board members.",
-        "japanese": "チームは課題に対して「現職の、義務として必要な」という方針を採用した。",
-        "clozeTarget": "incumbent"
+        "id": "exp4-review-incumbent-2",
+        "english": "It is incumbent on every lab worker to record the temperature twice a day.",
+        "japanese": "研究室で働く人は全員、1日に2回温度を記録する義務がある。",
+        "clozeTarget": "incumbent",
+        "sourceType": "reviewed"
+      },
+      {
+        "id": "exp4-review-incumbent-3",
+        "english": "As the incumbent chair, Dr. Lee will open the conference before handing the role to her successor.",
+        "japanese": "現職の議長であるリー博士が後任に役を引き継ぐ前に、会議の開会を宣言する。",
+        "clozeTarget": "incumbent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -1928,16 +2023,18 @@
     ],
     "examples": [
       {
-        "id": "w1062-e01",
-        "english": "The review panel described her musical ability as innate.",
-        "japanese": "審査委員会は対象を「生まれつきの」と評価した。",
-        "clozeTarget": "innate"
+        "id": "exp4-review-innate-1",
+        "english": "The child showed an innate sense of rhythm long before she began piano lessons.",
+        "japanese": "その子はピアノを習い始めるずっと前から、生まれつきリズム感があった。",
+        "clozeTarget": "innate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1062-e02",
-        "english": "The team adopted a innate approach to a child's curiosity.",
-        "japanese": "チームは課題に対して「生まれつきの」という方針を採用した。",
-        "clozeTarget": "innate"
+        "id": "exp4-review-innate-2",
+        "english": "Sea turtles have an innate ability to orient themselves toward the ocean after hatching.",
+        "japanese": "ウミガメには、孵化すると海の方向を見定める生得的な能力がある。",
+        "clozeTarget": "innate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2055,16 +2152,18 @@
     ],
     "examples": [
       {
-        "id": "w1066-e01",
-        "english": "The researchers chose to instigate the protest.",
-        "japanese": "研究者たちは「引き起こす、扇動する」という働きが起きる条件を調べた。",
-        "clozeTarget": "instigate"
+        "id": "exp4-review-instigate-1",
+        "english": "Rumors of sudden layoffs instigated a walkout at the factory.",
+        "japanese": "突然の人員削減のうわさがきっかけで、工場では従業員が抗議の退場をした。",
+        "clozeTarget": "instigated",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1066-e02",
-        "english": "During the hearing, the panel asked the witness to instigate a debate about school meals.",
-        "japanese": "公聴会では「引き起こす、扇動する」という行為の影響が議論された。",
-        "clozeTarget": "instigate"
+        "id": "exp4-review-instigate-2",
+        "english": "The general was accused of trying to instigate a revolt among the soldiers.",
+        "japanese": "その将軍は兵士たちの反乱を扇動しようとしたとして告発された。",
+        "clozeTarget": "instigate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2086,16 +2185,18 @@
     ],
     "examples": [
       {
-        "id": "w1067-e01",
-        "english": "The review panel described the radio signal as intermittent.",
-        "japanese": "審査委員会は対象を「断続的な」と評価した。",
-        "clozeTarget": "intermittent"
+        "id": "exp4-review-intermittent-1",
+        "english": "Intermittent power outages forced the radio station to broadcast from a generator.",
+        "japanese": "停電が断続的に起きたため、そのラジオ局は発電機を使って放送した。",
+        "clozeTarget": "Intermittent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1067-e02",
-        "english": "The team adopted a intermittent approach to the rain during the hike.",
-        "japanese": "チームは課題に対して「断続的な」という方針を採用した。",
-        "clozeTarget": "intermittent"
+        "id": "exp4-review-intermittent-2",
+        "english": "An intermittent beeping from the basement led the caretaker to a faulty alarm.",
+        "japanese": "地下室から断続的に聞こえる電子音をたどり、管理人は故障した警報器を見つけた。",
+        "clozeTarget": "intermittent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2117,16 +2218,18 @@
     ],
     "examples": [
       {
-        "id": "w1068-e01",
-        "english": "The researchers chose to legitimize the reform.",
-        "japanese": "研究者たちは「正当化する、合法化する」という働きが起きる条件を調べた。",
-        "clozeTarget": "legitimize"
+        "id": "exp4-review-legitimize-1",
+        "english": "The court's ruling helped legitimize the villagers' claim to the disputed land.",
+        "japanese": "裁判所の判決は、係争地に対する村人たちの権利主張を正当なものと認める助けになった。",
+        "clozeTarget": "legitimize",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1068-e02",
-        "english": "During the hearing, the panel asked the witness to legitimize the government's new policy.",
-        "japanese": "公聴会では「正当化する、合法化する」という行為の影響が議論された。",
-        "clozeTarget": "legitimize"
+        "id": "exp4-review-legitimize-2",
+        "english": "Public support may legitimize a policy, but it does not automatically make the policy fair.",
+        "japanese": "世論の支持によって政策が正当化されることはあっても、それだけで公平になるわけではない。",
+        "clozeTarget": "legitimize",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2179,16 +2282,18 @@
     ],
     "examples": [
       {
-        "id": "w1070-e01",
-        "english": "The review panel described the winning captain as magnanimous.",
-        "japanese": "審査委員会は対象を「寛大な、度量の大きい」と評価した。",
-        "clozeTarget": "magnanimous"
+        "id": "exp4-review-magnanimous-1",
+        "english": "The magnanimous runner congratulated the rival who had beaten him by a fraction of a second.",
+        "japanese": "度量の大きいその走者は、わずかの差で自分に勝ったライバルを祝福した。",
+        "clozeTarget": "magnanimous",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1070-e02",
-        "english": "The team adopted a magnanimous approach to her response to criticism.",
-        "japanese": "チームは課題に対して「寛大な、度量の大きい」という方針を採用した。",
-        "clozeTarget": "magnanimous"
+        "id": "exp4-review-magnanimous-2",
+        "english": "In a magnanimous gesture, the winning team invited its former coach to the celebration.",
+        "japanese": "勝ったチームは寛大な計らいとして、以前のコーチを祝賀会に招いた。",
+        "clozeTarget": "magnanimous",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2210,16 +2315,18 @@
     ],
     "examples": [
       {
-        "id": "w1071-e01",
-        "english": "The review panel described the young metal as malleable.",
-        "japanese": "審査委員会は対象を「柔軟な、加工しやすい」と評価した。",
-        "clozeTarget": "malleable"
+        "id": "exp4-review-malleable-1",
+        "english": "The gold is malleable enough to be hammered into a leaf thinner than paper.",
+        "japanese": "その金は紙より薄い箔に打ち延ばせるほど加工しやすい。",
+        "clozeTarget": "malleable",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1071-e02",
-        "english": "The team adopted a malleable approach to the new organization.",
-        "japanese": "チームは課題に対して「柔軟な、加工しやすい」という方針を採用した。",
-        "clozeTarget": "malleable"
+        "id": "exp4-review-malleable-2",
+        "english": "Young children's ideas about fairness are still malleable and shaped by experience.",
+        "japanese": "幼い子どもたちの公平さに対する考え方はまだ柔軟で、経験によって形作られる。",
+        "clozeTarget": "malleable",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2241,16 +2348,18 @@
     ],
     "examples": [
       {
-        "id": "w1072-e01",
-        "english": "The review panel described the office routine as mundane.",
-        "japanese": "審査委員会は対象を「平凡な、ありふれた」と評価した。",
-        "clozeTarget": "mundane"
+        "id": "exp4-review-mundane-1",
+        "english": "Before the expedition, the crew checked mundane details such as batteries and food supplies.",
+        "japanese": "遠征の前に、乗組員は電池や食料などのありふれた細部を確認した。",
+        "clozeTarget": "mundane",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1072-e02",
-        "english": "The team adopted a mundane approach to the household tasks.",
-        "japanese": "チームは課題に対して「平凡な、ありふれた」という方針を採用した。",
-        "clozeTarget": "mundane"
+        "id": "exp4-review-mundane-2",
+        "english": "A mundane receipt hidden in the drawer turned out to contain the clue to the mystery.",
+        "japanese": "引き出しに隠されていた何の変哲もないレシートが、謎を解く手がかりだった。",
+        "clozeTarget": "mundane",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2272,16 +2381,18 @@
     ],
     "examples": [
       {
-        "id": "w1073-e01",
-        "english": "The review panel described smartphone cameras as omnipresent.",
-        "japanese": "審査委員会は対象を「どこにでもある」と評価した。",
-        "clozeTarget": "omnipresent"
+        "id": "exp4-review-omnipresent-1",
+        "english": "In the city center, the omnipresent construction noise made quiet conversation difficult.",
+        "japanese": "市の中心部では工事の騒音があちこちに響き、静かに会話するのも難しかった。",
+        "clozeTarget": "omnipresent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1073-e02",
-        "english": "The team adopted a omnipresent approach to the smell of smoke.",
-        "japanese": "チームは課題に対して「どこにでもある」という方針を採用した。",
-        "clozeTarget": "omnipresent"
+        "id": "exp4-review-omnipresent-2",
+        "english": "Online advertisements have become so omnipresent that many users install blockers.",
+        "japanese": "オンライン広告は至るところに表示されるようになり、多くの利用者がブロッカーを入れている。",
+        "clozeTarget": "omnipresent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2335,16 +2446,18 @@
     ],
     "examples": [
       {
-        "id": "w1075-e01",
-        "english": "The review panel described the palace ceiling as ornate.",
-        "japanese": "審査委員会は対象を「装飾の多い」と評価した。",
-        "clozeTarget": "ornate"
+        "id": "exp4-review-ornate-1",
+        "english": "Sunlight caught the ornate carvings above the entrance to the old theater.",
+        "japanese": "古い劇場の入口上部にある精巧な彫刻に、日差しが当たった。",
+        "clozeTarget": "ornate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1075-e02",
-        "english": "The team adopted a ornate approach to the silver frame.",
-        "japanese": "チームは課題に対して「装飾の多い」という方針を採用した。",
-        "clozeTarget": "ornate"
+        "id": "exp4-review-ornate-2",
+        "english": "The invitation was written in ornate lettering on handmade paper.",
+        "japanese": "その招待状は手すきの紙に装飾的な字体で書かれていた。",
+        "clozeTarget": "ornate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2397,16 +2510,18 @@
     ],
     "examples": [
       {
-        "id": "w1077-e01",
-        "english": "The review panel described the newspaper editorial as partisan.",
-        "japanese": "審査委員会は対象を「党派的な、偏った」と評価した。",
-        "clozeTarget": "partisan"
+        "id": "exp4-review-partisan-1",
+        "english": "The newspaper's partisan coverage praised one candidate while ignoring her opponent's proposals.",
+        "japanese": "その新聞は党派的な報道を行い、一方の候補者を称賛する一方で対立候補の政策を無視した。",
+        "clozeTarget": "partisan",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1077-e02",
-        "english": "The team adopted a partisan approach to the committee's report.",
-        "japanese": "チームは課題に対して「党派的な、偏った」という方針を採用した。",
-        "clozeTarget": "partisan"
+        "id": "exp4-review-partisan-2",
+        "english": "The committee struggled to reach agreement in a deeply partisan legislature.",
+        "japanese": "党派対立が激しい議会では、委員会が合意に達するのも難しかった。",
+        "clozeTarget": "partisan",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2428,16 +2543,18 @@
     ],
     "examples": [
       {
-        "id": "w1078-e01",
-        "english": "The review panel described the witness's question as pertinent.",
-        "japanese": "審査委員会は対象を「関連のある、適切な」と評価した。",
-        "clozeTarget": "pertinent"
+        "id": "exp4-review-pertinent-1",
+        "english": "The judge asked the lawyer to focus on evidence pertinent to the case.",
+        "japanese": "裁判官は弁護士に、事件に関係する証拠に話を絞るよう求めた。",
+        "clozeTarget": "pertinent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1078-e02",
-        "english": "The team adopted a pertinent approach to the data in the appendix.",
-        "japanese": "チームは課題に対して「関連のある、適切な」という方針を採用した。",
-        "clozeTarget": "pertinent"
+        "id": "exp4-review-pertinent-2",
+        "english": "Please include only pertinent details in the emergency report.",
+        "japanese": "緊急報告書には関係のある情報だけを記載してください。",
+        "clozeTarget": "pertinent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2459,16 +2576,18 @@
     ],
     "examples": [
       {
-        "id": "w1079-e01",
-        "english": "The review panel described the climber's position as precarious.",
-        "japanese": "審査委員会は対象を「不安定な、危うい」と評価した。",
-        "clozeTarget": "precarious"
+        "id": "exp4-review-precarious-1",
+        "english": "The climber balanced on a precarious ledge while waiting for the rescue team.",
+        "japanese": "登山者は救助隊を待つ間、崩れそうな岩棚の上で体勢を保った。",
+        "clozeTarget": "precarious",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1079-e02",
-        "english": "The team adopted a precarious approach to the country's finances.",
-        "japanese": "チームは課題に対して「不安定な、危うい」という方針を採用した。",
-        "clozeTarget": "precarious"
+        "id": "exp4-review-precarious-2",
+        "english": "After the factory closed, the family's finances became precarious.",
+        "japanese": "工場が閉鎖されてから、その家族の暮らし向きは不安定になった。",
+        "clozeTarget": "precarious",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2522,16 +2641,18 @@
     ],
     "examples": [
       {
-        "id": "w1081-e01",
-        "english": "The review panel described the novelist as prolific.",
-        "japanese": "審査委員会は対象を「多作の、豊富な」と評価した。",
-        "clozeTarget": "prolific"
+        "id": "exp4-review-prolific-1",
+        "english": "The prolific novelist published a new mystery almost every year for three decades.",
+        "japanese": "その多作な小説家は、30年にわたってほぼ毎年新しいミステリーを出版した。",
+        "clozeTarget": "prolific",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1081-e02",
-        "english": "The team adopted a prolific approach to the region's vineyards.",
-        "japanese": "チームは課題に対して「多作の、豊富な」という方針を採用した。",
-        "clozeTarget": "prolific"
+        "id": "exp4-review-prolific-2",
+        "english": "A prolific strain of algae spread quickly through the warm lake.",
+        "japanese": "繁殖力の強い藻類の一種が、温かい湖の中で急速に広がった。",
+        "clozeTarget": "prolific",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2553,16 +2674,18 @@
     ],
     "examples": [
       {
-        "id": "w1082-e01",
-        "english": "The lecture examined propensity in the context of risk-taking.",
-        "japanese": "講義では「傾向、性向」という概念が取り上げられた。",
-        "clozeTarget": "propensity"
+        "id": "exp4-review-propensity-1",
+        "english": "The new software has a propensity to freeze when users upload large video files.",
+        "japanese": "その新しいソフトウェアは、利用者が大きな動画ファイルをアップロードすると固まりやすい。",
+        "clozeTarget": "propensity",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1082-e02",
-        "english": "A debate over propensity changed the committee's policy on late-night snacking.",
-        "japanese": "「傾向、性向」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "propensity"
+        "id": "exp4-review-propensity-2",
+        "english": "His propensity for exaggeration made the crew question even his accurate stories.",
+        "japanese": "大げさに話す癖があったため、乗組員たちは彼の正確な話まで疑うようになった。",
+        "clozeTarget": "propensity",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2616,16 +2739,18 @@
     ],
     "examples": [
       {
-        "id": "w1084-e01",
-        "english": "The review panel described the investor's decision as prudent.",
-        "japanese": "審査委員会は対象を「慎重な、賢明な」と評価した。",
-        "clozeTarget": "prudent"
+        "id": "exp4-review-prudent-1",
+        "english": "It would be prudent to keep a paper copy of the map in case the phone loses power.",
+        "japanese": "携帯電話の電池が切れた場合に備え、地図を紙でも持っておくのが賢明だろう。",
+        "clozeTarget": "prudent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1084-e02",
-        "english": "The team adopted a prudent approach to the doctor's advice.",
-        "japanese": "チームは課題に対して「慎重な、賢明な」という方針を採用した。",
-        "clozeTarget": "prudent"
+        "id": "exp4-review-prudent-2",
+        "english": "A prudent investor spread her savings across several different funds.",
+        "japanese": "慎重な投資家である彼女は、貯蓄を複数の異なるファンドに分散させた。",
+        "clozeTarget": "prudent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2647,16 +2772,18 @@
     ],
     "examples": [
       {
-        "id": "w1085-e01",
-        "english": "The review panel described the act of cheating as reprehensible.",
-        "japanese": "審査委員会は対象を「非難に値する」と評価した。",
-        "clozeTarget": "reprehensible"
+        "id": "exp4-review-reprehensible-1",
+        "english": "The court called the deliberate destruction of the evidence reprehensible.",
+        "japanese": "裁判所は、証拠を故意に破棄した行為を非難に値するとした。",
+        "clozeTarget": "reprehensible",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1085-e02",
-        "english": "The team adopted a reprehensible approach to the company's treatment of workers.",
-        "japanese": "チームは課題に対して「非難に値する」という方針を採用した。",
-        "clozeTarget": "reprehensible"
+        "id": "exp4-review-reprehensible-2",
+        "english": "Many viewers found the host's treatment of the young guest reprehensible.",
+        "japanese": "多くの視聴者は、司会者が若いゲストにした仕打ちをひどいと感じた。",
+        "clozeTarget": "reprehensible",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2678,16 +2805,18 @@
     ],
     "examples": [
       {
-        "id": "w1086-e01",
-        "english": "The researchers chose to retaliate the rival army.",
-        "japanese": "研究者たちは「報復する」という働きが起きる条件を調べた。",
-        "clozeTarget": "retaliate"
+        "id": "exp4-review-retaliate-1",
+        "english": "The workers refused to retaliate against the vandal who had damaged their tools.",
+        "japanese": "作業員たちは、自分たちの道具を壊した器物損壊犯に報復することを拒んだ。",
+        "clozeTarget": "retaliate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1086-e02",
-        "english": "During the hearing, the panel asked the witness to retaliate the manager's criticism.",
-        "japanese": "公聴会では「報復する」という行為の影響が議論された。",
-        "clozeTarget": "retaliate"
+        "id": "exp4-review-retaliate-2",
+        "english": "When one country imposed new tariffs, its trading partner threatened to retaliate.",
+        "japanese": "ある国が新たな関税を課すと、貿易相手国は報復措置を取ると脅した。",
+        "clozeTarget": "retaliate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2773,16 +2902,18 @@
     ],
     "examples": [
       {
-        "id": "w1089-e01",
-        "english": "The lecture examined zeal in the context of volunteer work.",
-        "japanese": "講義では「熱意、熱心さ」という概念が取り上げられた。",
-        "clozeTarget": "zeal"
+        "id": "exp4-review-zeal-1",
+        "english": "She approached the restoration of the faded mural with remarkable zeal.",
+        "japanese": "彼女は色あせた壁画の修復に並々ならぬ熱意で取り組んだ。",
+        "clozeTarget": "zeal",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1089-e02",
-        "english": "A debate over zeal changed the committee's policy on the new teacher's lessons.",
-        "japanese": "「熱意、熱心さ」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "zeal"
+        "id": "exp4-review-zeal-2",
+        "english": "The volunteers' zeal kept the neighborhood garden alive through the winter.",
+        "japanese": "ボランティアたちの熱心な活動のおかげで、地域の庭園は冬の間も維持された。",
+        "clozeTarget": "zeal",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2804,16 +2935,18 @@
     ],
     "examples": [
       {
-        "id": "w1090-e01",
-        "english": "The lecture examined audacity in the context of the climber's decision.",
-        "japanese": "講義では「大胆さ、厚かましさ」という概念が取り上げられた。",
-        "clozeTarget": "audacity"
+        "id": "exp4-review-audacity-1",
+        "english": "The young climber had the audacity to attempt the north face in midwinter.",
+        "japanese": "その若い登山家は大胆にも、真冬に北壁へ挑もうとした。",
+        "clozeTarget": "audacity",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1090-e02",
-        "english": "A debate over audacity changed the committee's policy on the journalist's question.",
-        "japanese": "「大胆さ、厚かましさ」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "audacity"
+        "id": "exp4-review-audacity-2",
+        "english": "She had the audacity to ask the famous chef to taste her first attempt at pasta.",
+        "japanese": "彼女は大胆にも、有名シェフに初めて作ったパスタを味見してほしいと頼んだ。",
+        "clozeTarget": "audacity",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2867,16 +3000,18 @@
     ],
     "examples": [
       {
-        "id": "w1092-e01",
-        "english": "The lecture examined avarice in the context of the ruler's downfall.",
-        "japanese": "講義では「強欲、貪欲」という概念が取り上げられた。",
-        "clozeTarget": "avarice"
+        "id": "exp4-review-avarice-1",
+        "english": "The king's avarice drove him to tax even the poorest villages.",
+        "japanese": "王は強欲さに駆られ、最も貧しい村々にまで税を課した。",
+        "clozeTarget": "avarice",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1092-e02",
-        "english": "A debate over avarice changed the committee's policy on the novel's villain.",
-        "japanese": "「強欲、貪欲」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "avarice"
+        "id": "exp4-review-avarice-2",
+        "english": "The fable warns that avarice can make people risk what they already have.",
+        "japanese": "その寓話は、強欲が人に今持っているものまで危険にさらさせると戒めている。",
+        "clozeTarget": "avarice",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2898,16 +3033,18 @@
     ],
     "examples": [
       {
-        "id": "w1093-e01",
-        "english": "The lecture examined benevolence in the context of the donor's gift.",
-        "japanese": "講義では「慈善、善意」という概念が取り上げられた。",
-        "clozeTarget": "benevolence"
+        "id": "exp4-review-benevolence-1",
+        "english": "The shelter survived the winter through the benevolence of local farmers.",
+        "japanese": "その避難所は地元の農家の善意によって冬を越すことができた。",
+        "clozeTarget": "benevolence",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1093-e02",
-        "english": "A debate over benevolence changed the committee's policy on the shelter's work.",
-        "japanese": "「慈善、善意」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "benevolence"
+        "id": "exp4-review-benevolence-2",
+        "english": "Her benevolence was clear in the quiet way she helped new students settle in.",
+        "japanese": "新入生が落ち着けるようさりげなく手助けする姿に、彼女の思いやりが表れていた。",
+        "clozeTarget": "benevolence",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -2929,16 +3066,18 @@
     ],
     "examples": [
       {
-        "id": "w1094-e01",
-        "english": "The lecture examined candor in the context of the coach's feedback.",
-        "japanese": "講義では「率直さ」という概念が取り上げられた。",
-        "clozeTarget": "candor"
+        "id": "exp4-review-candor-1",
+        "english": "The captain's candor about the team's mistakes earned the players' respect.",
+        "japanese": "チームの失敗について率直に語った主将は、選手たちの尊敬を得た。",
+        "clozeTarget": "candor",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1094-e02",
-        "english": "A debate over candor changed the committee's policy on the interview.",
-        "japanese": "「率直さ」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "candor"
+        "id": "exp4-review-candor-2",
+        "english": "I appreciated her candor when she told me the draft was confusing.",
+        "japanese": "原稿が分かりにくいと率直に言ってくれた彼女に感謝した。",
+        "clozeTarget": "candor",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3024,16 +3163,18 @@
     ],
     "examples": [
       {
-        "id": "w1097-e01",
-        "english": "The review panel described the weather as capricious.",
-        "japanese": "審査委員会は対象を「気まぐれな」と評価した。",
-        "clozeTarget": "capricious"
+        "id": "exp4-review-capricious-1",
+        "english": "The capricious spring weather brought sunshine, hail, and snow in a single afternoon.",
+        "japanese": "気まぐれな春の天気は、午後のうちに晴れ、ひょう、雪をもたらした。",
+        "clozeTarget": "capricious",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1097-e02",
-        "english": "The team adopted a capricious approach to the director's decisions.",
-        "japanese": "チームは課題に対して「気まぐれな」という方針を採用した。",
-        "clozeTarget": "capricious"
+        "id": "exp4-review-capricious-2",
+        "english": "A capricious hiring policy left applicants unsure of what the company valued.",
+        "japanese": "気まぐれな採用方針のせいで、応募者には会社が何を重視しているのか分からなかった。",
+        "clozeTarget": "capricious",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3117,16 +3258,18 @@
     ],
     "examples": [
       {
-        "id": "w1100-e01",
-        "english": "The review panel described the ambassador's tone as conciliatory.",
-        "japanese": "審査委員会は対象を「融和的な、懐柔的な」と評価した。",
-        "clozeTarget": "conciliatory"
+        "id": "exp4-review-conciliatory-1",
+        "english": "After the argument, Nina sent a conciliatory message suggesting they start again.",
+        "japanese": "口論の後、ニナは仕切り直そうと歩み寄るメッセージを送った。",
+        "clozeTarget": "conciliatory",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1100-e02",
-        "english": "The team adopted a conciliatory approach to the final proposal.",
-        "japanese": "チームは課題に対して「融和的な、懐柔的な」という方針を採用した。",
-        "clozeTarget": "conciliatory"
+        "id": "exp4-review-conciliatory-2",
+        "english": "The union welcomed the manager's conciliatory tone during contract talks.",
+        "japanese": "契約交渉で管理者が融和的な口調を示したことを、組合は歓迎した。",
+        "clozeTarget": "conciliatory",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3148,16 +3291,18 @@
     ],
     "examples": [
       {
-        "id": "w1101-e01",
-        "english": "The lecture examined conjecture in the context of the cause of the accident.",
-        "japanese": "講義では「推測、憶測」という概念が取り上げられた。",
-        "clozeTarget": "conjecture"
+        "id": "exp4-review-conjecture-1",
+        "english": "Without the missing pages, any explanation of the diary's ending is conjecture.",
+        "japanese": "失われたページがない以上、日記の結末についての説明はどれも推測にすぎない。",
+        "clozeTarget": "conjecture",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1101-e02",
-        "english": "A debate over conjecture changed the committee's policy on the scientist's theory.",
-        "japanese": "「推測、憶測」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "conjecture"
+        "id": "exp4-review-conjecture-2",
+        "english": "The detective's conjecture about the hidden passage proved correct when the wall opened.",
+        "japanese": "隠し通路が見つかると、その刑事が立てた推測は正しかったと分かった。",
+        "clozeTarget": "conjecture",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3179,16 +3324,18 @@
     ],
     "examples": [
       {
-        "id": "w1102-e01",
-        "english": "The lecture examined contempt in the context of the corrupt official.",
-        "japanese": "講義では「軽蔑」という概念が取り上げられた。",
-        "clozeTarget": "contempt"
+        "id": "exp4-review-contempt-1",
+        "english": "The witness showed contempt for the court by laughing during the testimony.",
+        "japanese": "その証人は証言中に笑い、法廷を侮辱する態度を示した。",
+        "clozeTarget": "contempt",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1102-e02",
-        "english": "A debate over contempt changed the committee's policy on the unfair rule.",
-        "japanese": "「軽蔑」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "contempt"
+        "id": "exp4-review-contempt-2",
+        "english": "The novel portrays the general's contempt for anyone who questioned his orders.",
+        "japanese": "その小説は、自分の命令に疑問を呈する者を誰であれ軽蔑する将軍を描いている。",
+        "clozeTarget": "contempt",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3210,16 +3357,18 @@
     ],
     "examples": [
       {
-        "id": "w1103-e01",
-        "english": "The review panel described the negotiator's response as adroit.",
-        "japanese": "審査委員会は対象を「巧みな、器用な」と評価した。",
-        "clozeTarget": "adroit"
+        "id": "exp4-review-adroit-1",
+        "english": "An adroit negotiator found a compromise that protected both farms' access to water.",
+        "japanese": "交渉上手なその人は、両方の農場が水を使える妥協案を見つけた。",
+        "clozeTarget": "adroit",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1103-e02",
-        "english": "The team adopted a adroit approach to the surgeon's movements.",
-        "japanese": "チームは課題に対して「巧みな、器用な」という方針を採用した。",
-        "clozeTarget": "adroit"
+        "id": "exp4-review-adroit-2",
+        "english": "The goalkeeper made an adroit move to stop the ball from slipping past the post.",
+        "japanese": "ゴールキーパーは巧みな動きで、ボールがゴールポスト脇を抜けるのを防いだ。",
+        "clozeTarget": "adroit",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3241,16 +3390,18 @@
     ],
     "examples": [
       {
-        "id": "w1104-e01",
-        "english": "The lecture examined affluence in the context of the district.",
-        "japanese": "講義では「裕福さ、豊かさ」という概念が取り上げられた。",
-        "clozeTarget": "affluence"
+        "id": "exp4-review-affluence-1",
+        "english": "The town's growing affluence brought new restaurants but also drove up rents.",
+        "japanese": "町が豊かになるにつれて新しいレストランが増えたが、家賃も上がった。",
+        "clozeTarget": "affluence",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1104-e02",
-        "english": "A debate over affluence changed the committee's policy on the family's lifestyle.",
-        "japanese": "「裕福さ、豊かさ」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "affluence"
+        "id": "exp4-review-affluence-2",
+        "english": "Despite her family's affluence, she chose to work as a volunteer nurse abroad.",
+        "japanese": "裕福な家庭に育ったにもかかわらず、彼女は海外でボランティア看護師として働く道を選んだ。",
+        "clozeTarget": "affluence",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3272,16 +3423,18 @@
     ],
     "examples": [
       {
-        "id": "w1105-e01",
-        "english": "The review panel described the researcher as agnostic.",
-        "japanese": "審査委員会は対象を「不可知論の、特定の立場を決めない」と評価した。",
-        "clozeTarget": "agnostic"
+        "id": "exp4-review-agnostic-1",
+        "english": "The researchers remained agnostic about the cause until more samples could be tested.",
+        "japanese": "研究者たちは、さらに試料を検査できるまで原因について判断を保留した。",
+        "clozeTarget": "agnostic",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1105-e02",
-        "english": "The team adopted a agnostic approach to the software design.",
-        "japanese": "チームは課題に対して「不可知論の、特定の立場を決めない」という方針を採用した。",
-        "clozeTarget": "agnostic"
+        "id": "exp4-review-agnostic-2",
+        "english": "Her agnostic position allowed her to consider evidence for both explanations fairly.",
+        "japanese": "どちらの説についても公平に証拠を検討できたのは、彼女が特定の立場を取らなかったからだ。",
+        "clozeTarget": "agnostic",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3303,16 +3456,18 @@
     ],
     "examples": [
       {
-        "id": "w1106-e01",
-        "english": "The lecture examined alchemy in the context of the chef's technique.",
-        "japanese": "講義では「錬金術、魔法のような変化」という概念が取り上げられた。",
-        "clozeTarget": "alchemy"
+        "id": "exp4-review-alchemy-1",
+        "english": "Medieval alchemy sought a way to turn ordinary metals into gold.",
+        "japanese": "中世の錬金術は、ありふれた金属を金に変える方法を探し求めた。",
+        "clozeTarget": "alchemy",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1106-e02",
-        "english": "A debate over alchemy changed the committee's policy on the theater's atmosphere.",
-        "japanese": "「錬金術、魔法のような変化」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "alchemy"
+        "id": "exp4-review-alchemy-2",
+        "english": "The chef's alchemy of smoke, salt, and citrus transformed a simple fish into a memorable meal.",
+        "japanese": "燻製の香り、塩、柑橘類を操るシェフの魔法のような技で、シンプルな魚料理が忘れがたい一皿に変わった。",
+        "clozeTarget": "alchemy",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3366,16 +3521,18 @@
     ],
     "examples": [
       {
-        "id": "w1108-e01",
-        "english": "The researchers chose to amalgamate the two departments.",
-        "japanese": "研究者たちは「合併する、融合する」という働きが起きる条件を調べた。",
-        "clozeTarget": "amalgamate"
+        "id": "exp4-review-amalgamate-1",
+        "english": "The two banks decided to amalgamate after years of competing for the same customers.",
+        "japanese": "同じ顧客をめぐって何年も競ってきた2つの銀行は、合併することにした。",
+        "clozeTarget": "amalgamate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1108-e02",
-        "english": "During the hearing, the panel asked the witness to amalgamate the musical traditions.",
-        "japanese": "公聴会では「合併する、融合する」という行為の影響が議論された。",
-        "clozeTarget": "amalgamate"
+        "id": "exp4-review-amalgamate-2",
+        "english": "The composer tried to amalgamate folk melodies with electronic sounds.",
+        "japanese": "作曲家は民謡の旋律と電子音を融合させようとした。",
+        "clozeTarget": "amalgamate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3429,16 +3586,18 @@
     ],
     "examples": [
       {
-        "id": "w1110-e01",
-        "english": "The review panel described the committee as amenable.",
-        "japanese": "審査委員会は対象を「従順な、受け入れやすい」と評価した。",
-        "clozeTarget": "amenable"
+        "id": "exp4-review-amenable-1",
+        "english": "The landlord was amenable to installing a ramp at the entrance.",
+        "japanese": "大家は入口にスロープを設置することに応じてくれた。",
+        "clozeTarget": "amenable",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1110-e02",
-        "english": "The team adopted a amenable approach to the patient.",
-        "japanese": "チームは課題に対して「従順な、受け入れやすい」という方針を採用した。",
-        "clozeTarget": "amenable"
+        "id": "exp4-review-amenable-2",
+        "english": "This soft clay is amenable to shaping by hand, even after it begins to dry.",
+        "japanese": "この柔らかい粘土は、乾き始めても手で形を整えやすい。",
+        "clozeTarget": "amenable",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3460,16 +3619,18 @@
     ],
     "examples": [
       {
-        "id": "w1111-e01",
-        "english": "The review panel described the quotation as apposite.",
-        "japanese": "審査委員会は対象を「適切な、ぴったりの」と評価した。",
-        "clozeTarget": "apposite"
+        "id": "exp4-review-apposite-1",
+        "english": "The historian chose an apposite quotation to introduce her lecture on memory.",
+        "japanese": "その歴史家は記憶についての講義の導入にふさわしい引用を選んだ。",
+        "clozeTarget": "apposite",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1111-e02",
-        "english": "The team adopted a apposite approach to the example in the lecture.",
-        "japanese": "チームは課題に対して「適切な、ぴったりの」という方針を採用した。",
-        "clozeTarget": "apposite"
+        "id": "exp4-review-apposite-2",
+        "english": "His apposite analogy between a city and a living organism clarified the design proposal.",
+        "japanese": "都市と生物を結びつけた彼の的確なたとえで、設計案が分かりやすくなった。",
+        "clozeTarget": "apposite",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3491,16 +3652,18 @@
     ],
     "examples": [
       {
-        "id": "w1112-e01",
-        "english": "The researchers chose to arbitrate the labor dispute.",
-        "japanese": "研究者たちは「仲裁する」という働きが起きる条件を調べた。",
-        "clozeTarget": "arbitrate"
+        "id": "exp4-review-arbitrate-1",
+        "english": "A retired judge agreed to arbitrate the dispute between the dockworkers and the shipping company.",
+        "japanese": "退職した裁判官が、港湾労働者と海運会社の争いを仲裁することに同意した。",
+        "clozeTarget": "arbitrate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1112-e02",
-        "english": "During the hearing, the panel asked the witness to arbitrate the contract conflict.",
-        "japanese": "公聴会では「仲裁する」という行為の影響が議論された。",
-        "clozeTarget": "arbitrate"
+        "id": "exp4-review-arbitrate-2",
+        "english": "The mediator was asked to arbitrate between two departments competing for the same budget.",
+        "japanese": "調停役は、同じ予算を求めて対立する2つの部署の間を取り持つよう頼まれた。",
+        "clozeTarget": "arbitrate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3554,16 +3717,18 @@
     ],
     "examples": [
       {
-        "id": "w1114-e01",
-        "english": "The review panel described the investor as avaricious.",
-        "japanese": "審査委員会は対象を「強欲な」と評価した。",
-        "clozeTarget": "avaricious"
+        "id": "exp4-review-avaricious-1",
+        "english": "The avaricious landlord kept raising rents while refusing to repair the broken heating.",
+        "japanese": "強欲な大家は暖房の故障を直そうとせず、家賃だけを上げ続けた。",
+        "clozeTarget": "avaricious",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1114-e02",
-        "english": "The team adopted a avaricious approach to the fictional king.",
-        "japanese": "チームは課題に対して「強欲な」という方針を採用した。",
-        "clozeTarget": "avaricious"
+        "id": "exp4-review-avaricious-2",
+        "english": "In the story, an avaricious merchant loses his fortune because he trusts no one.",
+        "japanese": "その物語では、強欲な商人が誰も信じなかったために財産を失う。",
+        "clozeTarget": "avaricious",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3616,16 +3781,18 @@
     ],
     "examples": [
       {
-        "id": "w1116-e01",
-        "english": "The review panel described the apology as belated.",
-        "japanese": "審査委員会は対象を「遅ればせの」と評価した。",
-        "clozeTarget": "belated"
+        "id": "exp4-review-belated-1",
+        "english": "Her belated apology came after the friendship had already ended.",
+        "japanese": "彼女が謝罪したのは遅すぎて、その頃には友情はすでに終わっていた。",
+        "clozeTarget": "belated",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1116-e02",
-        "english": "The team adopted a belated approach to the birthday card.",
-        "japanese": "チームは課題に対して「遅ればせの」という方針を採用した。",
-        "clozeTarget": "belated"
+        "id": "exp4-review-belated-2",
+        "english": "A belated shipment of seeds arrived just as the rainy season was ending.",
+        "japanese": "種の到着は遅れ、雨季が終わろうとする頃になってようやく届いた。",
+        "clozeTarget": "belated",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3647,16 +3814,18 @@
     ],
     "examples": [
       {
-        "id": "w1117-e01",
-        "english": "The review panel described the family as bereft.",
-        "japanese": "審査委員会は対象を「失った、奪われた」と評価した。",
-        "clozeTarget": "bereft"
+        "id": "exp4-review-bereft-1",
+        "english": "After the library closed, the children felt bereft of their only warm place to study.",
+        "japanese": "図書館が閉館すると、子どもたちは勉強できる唯一の暖かい場所を失ったように感じた。",
+        "clozeTarget": "bereft",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1117-e02",
-        "english": "The team adopted a bereft approach to the village after the fire.",
-        "japanese": "チームは課題に対して「失った、奪われた」という方針を採用した。",
-        "clozeTarget": "bereft"
+        "id": "exp4-review-bereft-2",
+        "english": "The landscape looked bereft of color beneath the winter fog.",
+        "japanese": "冬の霧に覆われた景色からは色が失われたように見えた。",
+        "clozeTarget": "bereft",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3774,16 +3943,18 @@
     ],
     "examples": [
       {
-        "id": "w1121-e01",
-        "english": "The review panel described the clerk's reply as brusque.",
-        "japanese": "審査委員会は対象を「ぶっきらぼうな」と評価した。",
-        "clozeTarget": "brusque"
+        "id": "exp4-review-brusque-1",
+        "english": "The clerk gave a brusque reply and turned back to the long line of customers.",
+        "japanese": "店員はそっけなく答えると、長い客の列に向き直った。",
+        "clozeTarget": "brusque",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1121-e02",
-        "english": "The team adopted a brusque approach to the doctor's manner.",
-        "japanese": "チームは課題に対して「ぶっきらぼうな」という方針を採用した。",
-        "clozeTarget": "brusque"
+        "id": "exp4-review-brusque-2",
+        "english": "Although the doctor sounded brusque, she carefully explained every test result.",
+        "japanese": "医師の口調はぶっきらぼうだったが、検査結果は一つずつ丁寧に説明してくれた。",
+        "clozeTarget": "brusque",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3869,16 +4040,25 @@
     ],
     "examples": [
       {
-        "id": "w1124-e01",
-        "english": "The review panel described the team's mood as buoyant.",
-        "japanese": "審査委員会は対象を「明るく元気な、浮力のある」と評価した。",
-        "clozeTarget": "buoyant"
+        "id": "exp4-review-buoyant-1",
+        "english": "The cork remained buoyant even after the waves pushed it beneath the dock.",
+        "japanese": "波に桟橋の下へ押し込まれても、コルクは浮力を保っていた。",
+        "clozeTarget": "buoyant",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1124-e02",
-        "english": "The team adopted a buoyant approach to the rescue raft.",
-        "japanese": "チームは課題に対して「明るく元気な、浮力のある」という方針を採用した。",
-        "clozeTarget": "buoyant"
+        "id": "exp4-review-buoyant-2",
+        "english": "Her buoyant mood lifted the spirits of the exhausted rescue crew.",
+        "japanese": "彼女の明るく前向きな気分が、疲れ切った救助隊を元気づけた。",
+        "clozeTarget": "buoyant",
+        "sourceType": "reviewed"
+      },
+      {
+        "id": "exp4-review-buoyant-3",
+        "english": "Investors stayed buoyant after the company announced a successful trial.",
+        "japanese": "会社が試験の成功を発表すると、投資家たちは楽観的な見方を保った。",
+        "clozeTarget": "buoyant",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -3931,16 +4111,18 @@
     ],
     "examples": [
       {
-        "id": "w1126-e01",
-        "english": "The review panel described the statue as colossal.",
-        "japanese": "審査委員会は対象を「巨大な、途方もない」と評価した。",
-        "clozeTarget": "colossal"
+        "id": "exp4-review-colossal-1",
+        "english": "A colossal statue of a sea goddess stands at the entrance to the harbor.",
+        "japanese": "港の入口には、海の女神をかたどった巨大な像が立っている。",
+        "clozeTarget": "colossal",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1126-e02",
-        "english": "The team adopted a colossal approach to the cost of the project.",
-        "japanese": "チームは課題に対して「巨大な、途方もない」という方針を採用した。",
-        "clozeTarget": "colossal"
+        "id": "exp4-review-colossal-2",
+        "english": "Restoring the flooded archive required a colossal effort from volunteers across the region.",
+        "japanese": "浸水した公文書館の復旧には、地域各地から集まったボランティアの多大な努力が必要だった。",
+        "clozeTarget": "colossal",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4026,16 +4208,18 @@
     ],
     "examples": [
       {
-        "id": "w1129-e01",
-        "english": "The review panel described the nurse as compassionate.",
-        "japanese": "審査委員会は対象を「思いやりのある」と評価した。",
-        "clozeTarget": "compassionate"
+        "id": "exp4-review-compassionate-1",
+        "english": "A compassionate nurse stayed beside the frightened child until his parents arrived.",
+        "japanese": "思いやりのある看護師は、両親が来るまでおびえた子どものそばにいた。",
+        "clozeTarget": "compassionate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1129-e02",
-        "english": "The team adopted a compassionate approach to the community response.",
-        "japanese": "チームは課題に対して「思いやりのある」という方針を採用した。",
-        "clozeTarget": "compassionate"
+        "id": "exp4-review-compassionate-2",
+        "english": "The judge gave a compassionate response to the first-time offender's circumstances.",
+        "japanese": "裁判官は、初犯の被告人が置かれた事情に理解を示した。",
+        "clozeTarget": "compassionate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4121,16 +4305,18 @@
     ],
     "examples": [
       {
-        "id": "w1132-e01",
-        "english": "The review panel described the manager's tone as condescending.",
-        "japanese": "審査委員会は対象を「見下したような」と評価した。",
-        "clozeTarget": "condescending"
+        "id": "exp4-review-condescending-1",
+        "english": "The manager's condescending tone made the new employee afraid to ask questions.",
+        "japanese": "管理者の見下したような口調のせいで、新入社員は質問しにくくなった。",
+        "clozeTarget": "condescending",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1132-e02",
-        "english": "The team adopted a condescending approach to the online reply.",
-        "japanese": "チームは課題に対して「見下したような」という方針を採用した。",
-        "clozeTarget": "condescending"
+        "id": "exp4-review-condescending-2",
+        "english": "The manager gave a condescending explanation of a tool the visiting engineer had designed herself.",
+        "japanese": "管理者は、訪問した技術者が自ら設計した道具について、見下すような説明をした。",
+        "clozeTarget": "condescending",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4215,16 +4401,25 @@
     ],
     "examples": [
       {
-        "id": "w1135-e01",
-        "english": "The researchers chose to confound the unexpected result.",
-        "japanese": "研究者たちは「困惑させる、反証する」という働きが起きる条件を調べた。",
-        "clozeTarget": "confound"
+        "id": "exp4-review-confound-1",
+        "english": "The survey results confounded experts who had predicted that the older design would win.",
+        "japanese": "古いデザインが勝つと予想していた専門家たちは、調査結果に困惑した。",
+        "clozeTarget": "confounded",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1135-e02",
-        "english": "During the hearing, the panel asked the witness to confound the difficult puzzle.",
-        "japanese": "公聴会では「困惑させる、反証する」という行為の影響が議論された。",
-        "clozeTarget": "confound"
+        "id": "exp4-review-confound-2",
+        "english": "The sudden disappearance of the footprints confounded the search team.",
+        "japanese": "足跡が突然消えたため、捜索隊は困り果てた。",
+        "clozeTarget": "confounded",
+        "sourceType": "reviewed"
+      },
+      {
+        "id": "exp4-review-confound-3",
+        "english": "One counterexample can confound the theory that all swans are white.",
+        "japanese": "たった一つの反例で、白鳥はすべて白いという理論が覆されることがある。",
+        "clozeTarget": "confound",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4246,16 +4441,18 @@
     ],
     "examples": [
       {
-        "id": "w1136-e01",
-        "english": "The lecture examined confluence in the context of the two rivers.",
-        "japanese": "講義では「合流、融合」という概念が取り上げられた。",
-        "clozeTarget": "confluence"
+        "id": "exp4-review-confluence-1",
+        "english": "The old trading post stood near the confluence of the two rivers.",
+        "japanese": "その古い交易所は2つの川の合流地点の近くにあった。",
+        "clozeTarget": "confluence",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1136-e02",
-        "english": "A debate over confluence changed the committee's policy on several cultural traditions.",
-        "japanese": "「合流、融合」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "confluence"
+        "id": "exp4-review-confluence-2",
+        "english": "The festival grew from a confluence of music, food, and traditions brought by immigrants.",
+        "japanese": "その祭りは、移民が持ち込んだ音楽、食べ物、伝統が融合して生まれた。",
+        "clozeTarget": "confluence",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4277,16 +4474,25 @@
     ],
     "examples": [
       {
-        "id": "w1137-e01",
-        "english": "The review panel described the evidence as congruent.",
-        "japanese": "審査委員会は対象を「一致した、合同の」と評価した。",
-        "clozeTarget": "congruent"
+        "id": "exp4-review-congruent-1",
+        "english": "The two triangles are congruent because their corresponding sides have equal lengths.",
+        "japanese": "対応する辺の長さが等しいため、その2つの三角形は合同だ。",
+        "clozeTarget": "congruent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1137-e02",
-        "english": "The team adopted a congruent approach to the two geometric shapes.",
-        "japanese": "チームは課題に対して「一致した、合同の」という方針を採用した。",
-        "clozeTarget": "congruent"
+        "id": "exp4-review-congruent-2",
+        "english": "Her actions were congruent with the values she had defended in public.",
+        "japanese": "彼女の行動は、公の場で掲げてきた価値観と一致していた。",
+        "clozeTarget": "congruent",
+        "sourceType": "reviewed"
+      },
+      {
+        "id": "exp4-review-congruent-3",
+        "english": "The new logo is congruent with the museum's modern architectural style.",
+        "japanese": "新しいロゴは、その美術館の現代的な建築様式に調和している。",
+        "clozeTarget": "congruent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4308,16 +4514,18 @@
     ],
     "examples": [
       {
-        "id": "w1138-e01",
-        "english": "The review panel described the explanation as conjectural.",
-        "japanese": "審査委員会は対象を「推測上の」と評価した。",
-        "clozeTarget": "conjectural"
+        "id": "exp4-review-conjectural-1",
+        "english": "Until the missing ship is found, every account of its final hours remains conjectural.",
+        "japanese": "行方不明の船が見つかるまでは、最期の数時間についての説明はどれも推測にとどまる。",
+        "clozeTarget": "conjectural",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1138-e02",
-        "english": "The team adopted a conjectural approach to the date of the settlement.",
-        "japanese": "チームは課題に対して「推測上の」という方針を採用した。",
-        "clozeTarget": "conjectural"
+        "id": "exp4-review-conjectural-2",
+        "english": "The article presents a conjectural link between the old map and the buried road.",
+        "japanese": "その記事は、古地図と埋もれた道路の関係を推測として提示している。",
+        "clozeTarget": "conjectural",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4339,16 +4547,18 @@
     ],
     "examples": [
       {
-        "id": "w1139-e01",
-        "english": "The review panel described the pianist as consummate.",
-        "japanese": "審査委員会は対象を「完璧な、熟練した」と評価した。",
-        "clozeTarget": "consummate"
+        "id": "exp4-review-consummate-1",
+        "english": "A consummate performer can hold an audience's attention without elaborate scenery.",
+        "japanese": "熟練した舞台人は、凝った舞台装置がなくても観客を引きつけられる。",
+        "clozeTarget": "consummate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1139-e02",
-        "english": "The team adopted a consummate approach to the diplomat's performance.",
-        "japanese": "チームは課題に対して「完璧な、熟練した」という方針を採用した。",
-        "clozeTarget": "consummate"
+        "id": "exp4-review-consummate-2",
+        "english": "With consummate skill, the glassblower shaped the molten glass into a delicate bird.",
+        "japanese": "ガラス職人は熟達した技で、溶けたガラスを繊細な鳥の形に仕上げた。",
+        "clozeTarget": "consummate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4370,16 +4580,18 @@
     ],
     "examples": [
       {
-        "id": "w1140-e01",
-        "english": "The review panel described the reviewer's remark as contemptuous.",
-        "japanese": "審査委員会は対象を「軽蔑的な」と評価した。",
-        "clozeTarget": "contemptuous"
+        "id": "exp4-review-contemptuous-1",
+        "english": "The critic gave the shallow imitation a contemptuous laugh.",
+        "japanese": "批評家はその薄っぺらな模倣を鼻で笑った。",
+        "clozeTarget": "contemptuous",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1140-e02",
-        "english": "The team adopted a contemptuous approach to the judge's expression.",
-        "japanese": "チームは課題に対して「軽蔑的な」という方針を採用した。",
-        "clozeTarget": "contemptuous"
+        "id": "exp4-review-contemptuous-2",
+        "english": "Her contemptuous glance made it clear that she had no respect for the corrupt official.",
+        "japanese": "彼女の軽蔑するような視線から、腐敗した役人をまったく尊敬していないことが伝わった。",
+        "clozeTarget": "contemptuous",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4433,16 +4645,18 @@
     ],
     "examples": [
       {
-        "id": "w1142-e01",
-        "english": "The review panel described the student as contrite.",
-        "japanese": "審査委員会は対象を「悔恨の、反省した」と評価した。",
-        "clozeTarget": "contrite"
+        "id": "exp4-review-contrite-1",
+        "english": "After breaking the neighbor's window, the boy offered a contrite apology and helped pay for the repair.",
+        "japanese": "隣家の窓を割った少年は、心から反省して謝り、修理代も負担した。",
+        "clozeTarget": "contrite",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1142-e02",
-        "english": "The team adopted a contrite approach to the official's statement.",
-        "japanese": "チームは課題に対して「悔恨の、反省した」という方針を採用した。",
-        "clozeTarget": "contrite"
+        "id": "exp4-review-contrite-2",
+        "english": "The singer looked contrite as she returned to the stage to apologize for arriving late.",
+        "japanese": "遅刻を謝るため舞台に戻った歌手は、申し訳なさそうな表情をしていた。",
+        "clozeTarget": "contrite",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4464,16 +4678,25 @@
     ],
     "examples": [
       {
-        "id": "w1143-e01",
-        "english": "The review panel described the port city as cosmopolitan.",
-        "japanese": "審査委員会は対象を「国際的な、洗練された」と評価した。",
-        "clozeTarget": "cosmopolitan"
+        "id": "exp4-review-cosmopolitan-1",
+        "english": "The cosmopolitan port city is home to restaurants serving food from five continents.",
+        "japanese": "その国際色豊かな港町には、5大陸の料理を出すレストランがある。",
+        "clozeTarget": "cosmopolitan",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1143-e02",
-        "english": "The team adopted a cosmopolitan approach to the restaurant district.",
-        "japanese": "チームは課題に対して「国際的な、洗練された」という方針を採用した。",
-        "clozeTarget": "cosmopolitan"
+        "id": "exp4-review-cosmopolitan-2",
+        "english": "Years of travel gave the photographer a cosmopolitan outlook on art and culture.",
+        "japanese": "長年の旅を通じて、その写真家は芸術や文化を広い国際的な視野で見るようになった。",
+        "clozeTarget": "cosmopolitan",
+        "sourceType": "reviewed"
+      },
+      {
+        "id": "exp4-review-cosmopolitan-3",
+        "english": "A cosmopolitan crowd filled the café during the film festival.",
+        "japanese": "映画祭の期間中、そのカフェは各国から集まった客でにぎわった。",
+        "clozeTarget": "cosmopolitan",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4495,16 +4718,18 @@
     ],
     "examples": [
       {
-        "id": "w1144-e01",
-        "english": "The review panel described the reader as credulous.",
-        "japanese": "審査委員会は対象を「だまされやすい」と評価した。",
-        "clozeTarget": "credulous"
+        "id": "exp4-review-credulous-1",
+        "english": "Credulous tourists paid for a fake tour after trusting a stranger's online advertisement.",
+        "japanese": "人を信じやすい観光客たちは、見知らぬ人のネット広告を信じて偽のツアー代を払った。",
+        "clozeTarget": "Credulous",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1144-e02",
-        "english": "The team adopted a credulous approach to the customer.",
-        "japanese": "チームは課題に対して「だまされやすい」という方針を採用した。",
-        "clozeTarget": "credulous"
+        "id": "exp4-review-credulous-2",
+        "english": "Only a credulous reader would accept the claim that one herb cures every disease.",
+        "japanese": "一つのハーブですべての病気が治るという主張を信じるのは、よほどだまされやすい読者だけだろう。",
+        "clozeTarget": "credulous",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4558,16 +4783,18 @@
     ],
     "examples": [
       {
-        "id": "w1146-e01",
-        "english": "The review panel described the inspection as cursory.",
-        "japanese": "審査委員会は対象を「ぞんざいな、ざっとした」と評価した。",
-        "clozeTarget": "cursory"
+        "id": "exp4-review-cursory-1",
+        "english": "A cursory inspection missed the hairline crack in the support beam.",
+        "japanese": "ざっと点検しただけでは、支柱に入った細いひびを見落とした。",
+        "clozeTarget": "cursory",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1146-e02",
-        "english": "The team adopted a cursory approach to the first reading.",
-        "japanese": "チームは課題に対して「ぞんざいな、ざっとした」という方針を採用した。",
-        "clozeTarget": "cursory"
+        "id": "exp4-review-cursory-2",
+        "english": "He gave the handwritten letter a cursory glance before placing it in the archive.",
+        "japanese": "彼は手書きの手紙にちらりと目を通してから、書庫に収めた。",
+        "clozeTarget": "cursory",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4589,16 +4816,18 @@
     ],
     "examples": [
       {
-        "id": "w1147-e01",
-        "english": "The researchers chose to debilitate the long illness.",
-        "japanese": "研究者たちは「衰弱させる」という働きが起きる条件を調べた。",
-        "clozeTarget": "debilitate"
+        "id": "exp4-review-debilitate-1",
+        "english": "A severe infection can debilitate patients for weeks after the fever subsides.",
+        "japanese": "重い感染症にかかると、熱が下がった後も何週間も体力が奪われることがある。",
+        "clozeTarget": "debilitate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1147-e02",
-        "english": "During the hearing, the panel asked the witness to debilitate the drought.",
-        "japanese": "公聴会では「衰弱させる」という行為の影響が議論された。",
-        "clozeTarget": "debilitate"
+        "id": "exp4-review-debilitate-2",
+        "english": "Prolonged heat can debilitate a search party, so rescuers carry extra water on summer missions.",
+        "japanese": "長引く暑さは捜索隊の体力を奪うため、救助隊員は夏の任務に水を余分に携行する。",
+        "clozeTarget": "debilitate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4620,16 +4849,18 @@
     ],
     "examples": [
       {
-        "id": "w1148-e01",
-        "english": "The researchers chose to decompose the fallen leaves.",
-        "japanese": "研究者たちは「分解する、腐敗する」という働きが起きる条件を調べた。",
-        "clozeTarget": "decompose"
+        "id": "exp4-review-decompose-1",
+        "english": "Fungi and bacteria decompose fallen leaves and return nutrients to the soil.",
+        "japanese": "菌類や細菌は落ち葉を分解し、養分を土に戻す。",
+        "clozeTarget": "decompose",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1148-e02",
-        "english": "During the hearing, the panel asked the witness to decompose the chemical compound.",
-        "japanese": "公聴会では「分解する、腐敗する」という行為の影響が議論された。",
-        "clozeTarget": "decompose"
+        "id": "exp4-review-decompose-2",
+        "english": "Without refrigeration, the fish began to decompose before the boat reached port.",
+        "japanese": "冷蔵しなかったため、船が港に着く前に魚は腐り始めた。",
+        "clozeTarget": "decompose",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4779,16 +5010,18 @@
     ],
     "examples": [
       {
-        "id": "w1153-e01",
-        "english": "The review panel described the railway line as defunct.",
-        "japanese": "審査委員会は対象を「廃止された、現存しない」と評価した。",
-        "clozeTarget": "defunct"
+        "id": "exp4-review-defunct-1",
+        "english": "The museum's archive contains maps from a defunct railway company.",
+        "japanese": "その博物館の資料室には、すでに存在しない鉄道会社の地図が保管されている。",
+        "clozeTarget": "defunct",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1153-e02",
-        "english": "The team adopted a defunct approach to the old company.",
-        "japanese": "チームは課題に対して「廃止された、現存しない」という方針を採用した。",
-        "clozeTarget": "defunct"
+        "id": "exp4-review-defunct-2",
+        "english": "A defunct rule still appeared in the employee handbook years after it had been repealed.",
+        "japanese": "廃止された規則が、撤廃から何年もたった後も従業員ハンドブックに載っていた。",
+        "clozeTarget": "defunct",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -4874,16 +5107,18 @@
     ],
     "examples": [
       {
-        "id": "w1156-e01",
-        "english": "The review panel described the chemical as deleterious.",
-        "japanese": "審査委員会は対象を「有害な」と評価した。",
-        "clozeTarget": "deleterious"
+        "id": "exp4-review-deleterious-1",
+        "english": "Scientists warned that the chemical could have deleterious effects on river insects.",
+        "japanese": "科学者たちは、その化学物質が川の昆虫に有害な影響を及ぼすおそれがあると警告した。",
+        "clozeTarget": "deleterious",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1156-e02",
-        "english": "The team adopted a deleterious approach to the lack of sleep.",
-        "japanese": "チームは課題に対して「有害な」という方針を採用した。",
-        "clozeTarget": "deleterious"
+        "id": "exp4-review-deleterious-2",
+        "english": "A lack of sleep has deleterious consequences for memory and concentration.",
+        "japanese": "睡眠不足は記憶力や集中力に悪影響を及ぼす。",
+        "clozeTarget": "deleterious",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5013,16 +5248,18 @@
     ],
     "examples": [
       {
-        "id": "w1160-e01",
-        "english": "The researchers chose to demystify the guide.",
-        "japanese": "研究者たちは「謎を解く、わかりやすく説明する」という働きが起きる条件を調べた。",
-        "clozeTarget": "demystify"
+        "id": "exp4-review-demystify-1",
+        "english": "The guide uses simple diagrams to demystify how the solar panels store energy.",
+        "japanese": "そのガイドは簡単な図を使って、太陽光パネルがどのように電気を蓄えるかを分かりやすく説明している。",
+        "clozeTarget": "demystify",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1160-e02",
-        "english": "During the hearing, the panel asked the witness to demystify the workshop.",
-        "japanese": "公聴会では「謎を解く、わかりやすく説明する」という行為の影響が議論された。",
-        "clozeTarget": "demystify"
+        "id": "exp4-review-demystify-2",
+        "english": "The mechanic's video demystified basic car maintenance for first-time drivers.",
+        "japanese": "その整備士の動画は、初心者ドライバー向けに基本的な車の手入れを分かりやすく解説した。",
+        "clozeTarget": "demystified",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5076,16 +5313,18 @@
     ],
     "examples": [
       {
-        "id": "w1162-e01",
-        "english": "The researchers chose to denigrate the campaign.",
-        "japanese": "研究者たちは「中傷する、価値を下げる」という働きが起きる条件を調べた。",
-        "clozeTarget": "denigrate"
+        "id": "exp4-review-denigrate-1",
+        "english": "The campaign tried to denigrate its rival by spreading rumors about the candidate's family.",
+        "japanese": "その陣営は候補者の家族に関するうわさを広め、対立候補の評判を落とそうとした。",
+        "clozeTarget": "denigrate",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1162-e02",
-        "english": "During the hearing, the panel asked the witness to denigrate the rival's work.",
-        "japanese": "公聴会では「中傷する、価値を下げる」という行為の影響が議論された。",
-        "clozeTarget": "denigrate"
+        "id": "exp4-review-denigrate-2",
+        "english": "The historian refused to denigrate the local activists who had opposed her research.",
+        "japanese": "その歴史家は、自分の研究に反対した地元の活動家たちを中傷することを拒んだ。",
+        "clozeTarget": "denigrate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5107,16 +5346,18 @@
     ],
     "examples": [
       {
-        "id": "w1163-e01",
-        "english": "The review panel described the villain's plan as diabolical.",
-        "japanese": "審査委員会は対象を「極悪な、ひどく悪い」と評価した。",
-        "clozeTarget": "diabolical"
+        "id": "exp4-review-diabolical-1",
+        "english": "The detective uncovered a diabolical scheme to poison the town's water supply.",
+        "japanese": "刑事は町の水道を汚染しようとする極悪非道な計画を暴いた。",
+        "clozeTarget": "diabolical",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1163-e02",
-        "english": "The team adopted a diabolical approach to the weather conditions.",
-        "japanese": "チームは課題に対して「極悪な、ひどく悪い」という方針を採用した。",
-        "clozeTarget": "diabolical"
+        "id": "exp4-review-diabolical-2",
+        "english": "In the story, the villain's diabolical trap nearly separated the explorers from their guide.",
+        "japanese": "その物語では、悪役の恐ろしい罠によって探検家たちはガイドとはぐれそうになった。",
+        "clozeTarget": "diabolical",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5138,16 +5379,18 @@
     ],
     "examples": [
       {
-        "id": "w1164-e01",
-        "english": "The review panel described the new speaker as diffident.",
-        "japanese": "審査委員会は対象を「自信のない、遠慮がちな」と評価した。",
-        "clozeTarget": "diffident"
+        "id": "exp4-review-diffident-1",
+        "english": "The diffident student rehearsed her question several times before speaking to the professor.",
+        "japanese": "内気な学生は教授に話しかける前に、質問を何度も練習した。",
+        "clozeTarget": "diffident",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1164-e02",
-        "english": "The team adopted a diffident approach to her first presentation.",
-        "japanese": "チームは課題に対して「自信のない、遠慮がちな」という方針を採用した。",
-        "clozeTarget": "diffident"
+        "id": "exp4-review-diffident-2",
+        "english": "He gave a diffident smile when the audience applauded his first public reading.",
+        "japanese": "初めての朗読に観客が拍手すると、彼は自信なさげにほほ笑んだ。",
+        "clozeTarget": "diffident",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5169,16 +5412,18 @@
     ],
     "examples": [
       {
-        "id": "w1165-e01",
-        "english": "The review panel described the change in color as discernible.",
-        "japanese": "審査委員会は対象を「識別できる、明らかな」と評価した。",
-        "clozeTarget": "discernible"
+        "id": "exp4-review-discernible-1",
+        "english": "No discernible change appeared in the water after the filter was replaced.",
+        "japanese": "フィルターを交換しても、水に目立った変化は見られなかった。",
+        "clozeTarget": "discernible",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1165-e02",
-        "english": "The team adopted a discernible approach to a pattern in the data.",
-        "japanese": "チームは課題に対して「識別できる、明らかな」という方針を採用した。",
-        "clozeTarget": "discernible"
+        "id": "exp4-review-discernible-2",
+        "english": "From the shore, a faint trail of smoke was just discernible above the island.",
+        "japanese": "岸からは、島の上にかすかな煙の筋がどうにか見分けられた。",
+        "clozeTarget": "discernible",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5232,16 +5477,18 @@
     ],
     "examples": [
       {
-        "id": "w1167-e01",
-        "english": "The researchers chose to discredit the forged document.",
-        "japanese": "研究者たちは「信用を失わせる」という働きが起きる条件を調べた。",
-        "clozeTarget": "discredit"
+        "id": "exp4-review-discredit-1",
+        "english": "The newly discovered letters discredited the official story about the explorer's disappearance.",
+        "japanese": "新たに見つかった手紙によって、探検家の失踪に関する公式発表の信頼性が損なわれた。",
+        "clozeTarget": "discredited",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1167-e02",
-        "english": "During the hearing, the panel asked the witness to discredit the inaccurate report.",
-        "japanese": "公聴会では「信用を失わせる」という行為の影響が議論された。",
-        "clozeTarget": "discredit"
+        "id": "exp4-review-discredit-2",
+        "english": "A series of bribery scandals discredited the entire inspection agency.",
+        "japanese": "一連の贈収賄事件によって、検査機関全体の信用が失われた。",
+        "clozeTarget": "discredited",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5390,16 +5637,25 @@
     ],
     "examples": [
       {
-        "id": "w1172-e01",
-        "english": "The review panel described the two research results as divergent.",
-        "japanese": "審査委員会は対象を「分岐する、異なる」と評価した。",
-        "clozeTarget": "divergent"
+        "id": "exp4-review-divergent-1",
+        "english": "The two scientists reached divergent conclusions after analyzing the same fossils.",
+        "japanese": "同じ化石を分析した2人の科学者は、異なる結論に達した。",
+        "clozeTarget": "divergent",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1172-e02",
-        "english": "The team adopted a divergent approach to the authors' opinions.",
-        "japanese": "チームは課題に対して「分岐する、異なる」という方針を採用した。",
-        "clozeTarget": "divergent"
+        "id": "exp4-review-divergent-2",
+        "english": "The hikers followed divergent paths and agreed to meet again at the lake.",
+        "japanese": "ハイカーたちは分かれた道を進み、湖で再会することにした。",
+        "clozeTarget": "divergent",
+        "sourceType": "reviewed"
+      },
+      {
+        "id": "exp4-review-divergent-3",
+        "english": "The committee had divergent views on whether the old theater should be restored or replaced.",
+        "japanese": "古い劇場を修復すべきか建て替えるべきかについて、委員会の意見は分かれていた。",
+        "clozeTarget": "divergent",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5485,16 +5741,18 @@
     ],
     "examples": [
       {
-        "id": "w1175-e01",
-        "english": "The review panel described the horse as docile.",
-        "japanese": "審査委員会は対象を「従順な、おとなしい」と評価した。",
-        "clozeTarget": "docile"
+        "id": "exp4-review-docile-1",
+        "english": "The usually docile horse panicked when fireworks exploded nearby.",
+        "japanese": "普段はおとなしい馬も、近くで花火が上がると取り乱した。",
+        "clozeTarget": "docile",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1175-e02",
-        "english": "The team adopted a docile approach to the classroom dog.",
-        "japanese": "チームは課題に対して「従順な、おとなしい」という方針を採用した。",
-        "clozeTarget": "docile"
+        "id": "exp4-review-docile-2",
+        "english": "The shelter's docile dog let the toddler gently brush its coat.",
+        "japanese": "その保護施設のおとなしい犬は、幼児に優しく毛をとかしてもらった。",
+        "clozeTarget": "docile",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5516,16 +5774,18 @@
     ],
     "examples": [
       {
-        "id": "w1176-e01",
-        "english": "The researchers chose to enervate the heat.",
-        "japanese": "研究者たちは「弱らせる、気力を奪う」という働きが起きる条件を調べた。",
-        "clozeTarget": "enervate"
+        "id": "exp4-review-enervate-1",
+        "english": "The relentless heat enervated the rescue crew before they reached the summit.",
+        "japanese": "容赦ない暑さで救助隊は山頂に着く前に体力を奪われた。",
+        "clozeTarget": "enervated",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1176-e02",
-        "english": "During the hearing, the panel asked the witness to enervate the endless paperwork.",
-        "japanese": "公聴会では「弱らせる、気力を奪う」という行為の影響が議論された。",
-        "clozeTarget": "enervate"
+        "id": "exp4-review-enervate-2",
+        "english": "Months of uncertainty had enervated the negotiators, leaving them unable to make a clear decision.",
+        "japanese": "何か月も不確かな状況が続き、交渉担当者たちは気力を失って明確な決断を下せなくなっていた。",
+        "clozeTarget": "enervated",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5547,16 +5807,18 @@
     ],
     "examples": [
       {
-        "id": "w1177-e01",
-        "english": "The review panel described the social custom as entrenched.",
-        "japanese": "審査委員会は対象を「根深い、定着した」と評価した。",
-        "clozeTarget": "entrenched"
+        "id": "exp4-review-entrenched-1",
+        "english": "Entrenched interests in the fishing industry slowed efforts to protect the reef.",
+        "japanese": "漁業界に根深くある利害関係が、サンゴ礁を守る取り組みを遅らせた。",
+        "clozeTarget": "Entrenched",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1177-e02",
-        "english": "The team adopted a entrenched approach to the old prejudice.",
-        "japanese": "チームは課題に対して「根深い、定着した」という方針を採用した。",
-        "clozeTarget": "entrenched"
+        "id": "exp4-review-entrenched-2",
+        "english": "The belief that only city schools can offer a good education is deeply entrenched in the region.",
+        "japanese": "質の高い教育を受けられるのは都市部の学校だけだという考えが、その地域には深く根付いている。",
+        "clozeTarget": "entrenched",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5610,16 +5872,18 @@
     ],
     "examples": [
       {
-        "id": "w1179-e01",
-        "english": "The researchers chose to enumerate the report.",
-        "japanese": "研究者たちは「列挙する」という働きが起きる条件を調べた。",
-        "clozeTarget": "enumerate"
+        "id": "exp4-review-enumerate-1",
+        "english": "The safety manual enumerates the steps to follow when a chemical alarm sounds.",
+        "japanese": "安全マニュアルには、化学物質の警報が鳴ったときに取るべき手順が列挙されている。",
+        "clozeTarget": "enumerates",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1179-e02",
-        "english": "During the hearing, the panel asked the witness to enumerate the speaker's reasons.",
-        "japanese": "公聴会では「列挙する」という行為の影響が議論された。",
-        "clozeTarget": "enumerate"
+        "id": "exp4-review-enumerate-2",
+        "english": "During the interview, the witness struggled to enumerate every vehicle that had passed the gate.",
+        "japanese": "面接中、証人は門を通過した車両をすべて挙げるのに苦労した。",
+        "clozeTarget": "enumerate",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5641,16 +5905,18 @@
     ],
     "examples": [
       {
-        "id": "w1180-e01",
-        "english": "The review panel described the satellite signal as erratic.",
-        "japanese": "審査委員会は対象を「不規則な、予測不能な」と評価した。",
-        "clozeTarget": "erratic"
+        "id": "exp4-review-erratic-1",
+        "english": "The patient's erratic pulse led the nurse to call the doctor immediately.",
+        "japanese": "患者の脈が不規則だったため、看護師はすぐに医師を呼んだ。",
+        "clozeTarget": "erratic",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1180-e02",
-        "english": "The team adopted a erratic approach to the driver's behavior.",
-        "japanese": "チームは課題に対して「不規則な、予測不能な」という方針を採用した。",
-        "clozeTarget": "erratic"
+        "id": "exp4-review-erratic-2",
+        "english": "Erratic rainfall made it difficult for farmers to decide when to plant rice.",
+        "japanese": "雨の降り方が不安定で、農家は稲を植える時期を決めにくかった。",
+        "clozeTarget": "Erratic",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5799,16 +6065,18 @@
     ],
     "examples": [
       {
-        "id": "w1185-e01",
-        "english": "The review panel described the details as extraneous.",
-        "japanese": "審査委員会は対象を「余分な、無関係な」と評価した。",
-        "clozeTarget": "extraneous"
+        "id": "exp4-review-extraneous-1",
+        "english": "The editor removed extraneous details that distracted readers from the main argument.",
+        "japanese": "編集者は、読者の注意を主張の本筋からそらす余計な細部を削除した。",
+        "clozeTarget": "extraneous",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1185-e02",
-        "english": "The team adopted a extraneous approach to the decoration.",
-        "japanese": "チームは課題に対して「余分な、無関係な」という方針を採用した。",
-        "clozeTarget": "extraneous"
+        "id": "exp4-review-extraneous-2",
+        "english": "A microphone picked up extraneous noise from the air conditioner during the interview.",
+        "japanese": "インタビュー中、マイクがエアコンの雑音まで拾ってしまった。",
+        "clozeTarget": "extraneous",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -5989,16 +6257,18 @@
     ],
     "examples": [
       {
-        "id": "w1191-e01",
-        "english": "The lecture examined fervor in the context of the fans.",
-        "japanese": "講義では「熱情、熱意」という概念が取り上げられた。",
-        "clozeTarget": "fervor"
+        "id": "exp4-review-fervor-1",
+        "english": "The volunteers worked with such fervor that they repaired the playground in a single weekend.",
+        "japanese": "ボランティアたちは熱心に作業し、たった1回の週末で遊び場を修理した。",
+        "clozeTarget": "fervor",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1191-e02",
-        "english": "A debate over fervor changed the committee's policy on the campaign volunteers.",
-        "japanese": "「熱情、熱意」をめぐる議論を受け、委員会は方針を見直した。",
-        "clozeTarget": "fervor"
+        "id": "exp4-review-fervor-2",
+        "english": "The singer's fervor for preserving regional folk music inspired a new generation of performers.",
+        "japanese": "地域の民謡を守ろうとする歌手の情熱が、新しい世代の演奏家たちを奮い立たせた。",
+        "clozeTarget": "fervor",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -6052,16 +6322,18 @@
     ],
     "examples": [
       {
-        "id": "w1193-e01",
-        "english": "The review panel described the meeting as fortuitous.",
-        "japanese": "審査委員会は対象を「偶然の、幸運な」と評価した。",
-        "clozeTarget": "fortuitous"
+        "id": "exp4-review-fortuitous-1",
+        "english": "A fortuitous meeting at the airport connected the young composer with her future producer.",
+        "japanese": "空港での思いがけない出会いが、その若い作曲家を将来のプロデューサーと結びつけた。",
+        "clozeTarget": "fortuitous",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1193-e02",
-        "english": "The team adopted a fortuitous approach to the discovery.",
-        "japanese": "チームは課題に対して「偶然の、幸運な」という方針を採用した。",
-        "clozeTarget": "fortuitous"
+        "id": "exp4-review-fortuitous-2",
+        "english": "It was fortuitous that the spare key was still hidden beneath the flowerpot.",
+        "japanese": "予備の鍵がまだ植木鉢の下に隠してあったのは、幸運だった。",
+        "clozeTarget": "fortuitous",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -6178,16 +6450,18 @@
     ],
     "examples": [
       {
-        "id": "w1197-e01",
-        "english": "The review panel described the witness's comment as germane.",
-        "japanese": "審査委員会は対象を「関係のある、適切な」と評価した。",
-        "clozeTarget": "germane"
+        "id": "exp4-review-germane-1",
+        "english": "Please keep your questions germane to the safety issue under discussion.",
+        "japanese": "質問は、現在話し合っている安全上の問題に関係するものにしてください。",
+        "clozeTarget": "germane",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1197-e02",
-        "english": "The team adopted a germane approach to the evidence.",
-        "japanese": "チームは課題に対して「関係のある、適切な」という方針を採用した。",
-        "clozeTarget": "germane"
+        "id": "exp4-review-germane-2",
+        "english": "The witness's childhood memories were moving but not germane to the trial.",
+        "japanese": "証人の子どもの頃の思い出は心を打つものだったが、裁判とは関係がなかった。",
+        "clozeTarget": "germane",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -6209,16 +6483,18 @@
     ],
     "examples": [
       {
-        "id": "w1198-e01",
-        "english": "The review panel described the sales pitch as glib.",
-        "japanese": "審査委員会は対象を「口先だけの、軽薄な」と評価した。",
-        "clozeTarget": "glib"
+        "id": "exp4-review-glib-1",
+        "english": "The spokesperson gave a glib answer that did not address the residents' concerns.",
+        "japanese": "広報担当者は住民の懸念に答えず、口先だけの返事をした。",
+        "clozeTarget": "glib",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1198-e02",
-        "english": "The team adopted a glib approach to the politician's promise.",
-        "japanese": "チームは課題に対して「口先だけの、軽薄な」という方針を採用した。",
-        "clozeTarget": "glib"
+        "id": "exp4-review-glib-2",
+        "english": "His glib promises impressed the audience at first, but none of them became reality.",
+        "japanese": "彼の軽薄な約束は最初こそ聴衆を感心させたが、一つも実現しなかった。",
+        "clozeTarget": "glib",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -6240,16 +6516,18 @@
     ],
     "examples": [
       {
-        "id": "w1199-e01",
-        "english": "The review panel described the aristocrat's manner as haughty.",
-        "japanese": "審査委員会は対象を「傲慢な」と評価した。",
-        "clozeTarget": "haughty"
+        "id": "exp4-review-haughty-1",
+        "english": "The haughty count refused to speak to anyone below his rank.",
+        "japanese": "傲慢な伯爵は、自分より身分の低い人とは誰とも話そうとしなかった。",
+        "clozeTarget": "haughty",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1199-e02",
-        "english": "The team adopted a haughty approach to the executive's reply.",
-        "japanese": "チームは課題に対して「傲慢な」という方針を採用した。",
-        "clozeTarget": "haughty"
+        "id": "exp4-review-haughty-2",
+        "english": "A haughty reply from the official angered the families waiting outside the courthouse.",
+        "japanese": "役人の傲慢な返答に、裁判所の外で待つ家族たちは腹を立てた。",
+        "clozeTarget": "haughty",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [
@@ -6271,16 +6549,18 @@
     ],
     "examples": [
       {
-        "id": "w1200-e01",
-        "english": "The review panel described the mixture as homogeneous.",
-        "japanese": "審査委員会は対象を「均質な、同質の」と評価した。",
-        "clozeTarget": "homogeneous"
+        "id": "exp4-review-homogeneous-1",
+        "english": "Stir the mixture until the flour and water form a homogeneous paste.",
+        "japanese": "小麦粉と水が均一なペースト状になるまで混ぜてください。",
+        "clozeTarget": "homogeneous",
+        "sourceType": "reviewed"
       },
       {
-        "id": "w1200-e02",
-        "english": "The team adopted a homogeneous approach to the research sample.",
-        "japanese": "チームは課題に対して「均質な、同質の」という方針を採用した。",
-        "clozeTarget": "homogeneous"
+        "id": "exp4-review-homogeneous-2",
+        "english": "The survey found that the neighborhood was less homogeneous than planners had assumed.",
+        "japanese": "調査の結果、その地域は計画担当者が考えていたほど均質ではないと分かった。",
+        "clozeTarget": "homogeneous",
+        "sourceType": "reviewed"
       }
     ],
     "tags": [

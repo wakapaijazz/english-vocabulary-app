@@ -21,7 +21,7 @@ import { DictionaryPage } from "./pages/DictionaryPage";
 import { StatisticsPage } from "./pages/StatisticsPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import type { AppSettings, LearningHistory, QuizResult } from "./types/learning";
-import type { QuizType } from "./types/quiz";
+import type { QuizDifficulty, QuizType } from "./types/quiz";
 import type { VocabularyEntry } from "./types/vocabulary";
 import { createEmptyLearningState, loadLearningHistory, loadSettings, saveLearningHistory, saveSettings } from "./services/storageService";
 import { recordQuizResult } from "./review/masteryCalculator";
@@ -37,7 +37,7 @@ export default function App() {
   const [activePage, setActivePage] = useState<PageKey>("home");
   const [history, setHistory] = useState<LearningHistory>(() => loadLearningHistory());
   const [settings, setSettings] = useState<AppSettings>(() => loadSettings());
-  const [quizConfig, setQuizConfig] = useState<{ type: QuizType; mode: "all" | "new" | "review" | "mistakes" | "weak" }>({ type: "mixed", mode: "all" });
+  const [quizConfig, setQuizConfig] = useState<{ type: QuizType; mode: "all" | "new" | "review" | "mistakes" | "weak"; difficulty: QuizDifficulty }>({ type: "mixed", mode: "all", difficulty: { preset: "all", minLevel: 1, maxLevel: 8 } });
   const learnedCount = useMemo(() => Object.values(history).filter((state) => state.seenCount > 0).length, [history]);
 
   const updateHistory = (result: QuizResult) => {
@@ -48,7 +48,7 @@ export default function App() {
       return updated;
     });
   };
-  const openQuiz = (type: QuizType = "mixed", mode: "all" | "new" | "review" | "mistakes" | "weak" = "all") => { setQuizConfig({ type, mode }); setActivePage("quiz"); };
+  const openQuiz = (type: QuizType = "mixed", mode: "all" | "new" | "review" | "mistakes" | "weak" = "all") => { setQuizConfig((current) => ({ ...current, type, mode })); setActivePage("quiz"); };
   const saveAppSettings = (next: AppSettings) => { setSettings(next); saveSettings(next); };
 
   return <div className="app-shell">
@@ -56,7 +56,7 @@ export default function App() {
     <header className="mobile-header"><div className="brand"><span className="brand-mark">W</span><strong>wordly</strong></div><span className="mobile-progress">{learnedCount}/{entries.length} WORDS</span></header>
     <main className="main-content">
       {activePage === "home" && <HomePage entries={entries} history={history} onNavigate={setActivePage} onStartQuiz={openQuiz}/>} 
-      {activePage === "quiz" && <QuizPage entries={entries} history={history} questionCount={settings.questionsPerSet} config={{ type: quizConfig.type, mode: quizConfig.mode }} onAnswer={updateHistory} onExit={() => setActivePage("home")} onConfigChange={(type) => setQuizConfig((current) => ({ ...current, type }))}/>} 
+      {activePage === "quiz" && <QuizPage entries={entries} history={history} questionCount={settings.questionsPerSet} config={quizConfig} onAnswer={updateHistory} onExit={() => setActivePage("home")} onConfigChange={(type) => setQuizConfig((current) => ({ ...current, type }))} onDifficultyChange={(difficulty) => setQuizConfig((current) => ({ ...current, difficulty }))}/>}
       {activePage === "review" && <ReviewPage entries={entries} history={history} onStart={() => openQuiz("mixed", "review")} onNavigate={setActivePage}/>} 
       {activePage === "mistakes" && <MistakesPage entries={entries} history={history} onStart={() => openQuiz("mixed", "mistakes")}/>} 
       {activePage === "dictionary" && <DictionaryPage entries={entries}/>} 

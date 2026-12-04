@@ -10,7 +10,7 @@ import { phraseMeaningExpansion3 } from "../data/phraseMeaningExpansion3";
 import { phraseMeaningExpansion4 } from "../data/phraseMeaningExpansion4";
 import { phraseMeaningExpansion5 } from "../data/phraseMeaningExpansion5";
 import type { LearningHistory } from "../types/learning";
-import type { QuizChoice, QuizExample, QuizQuestion, QuizType } from "../types/quiz";
+import type { QuizChoice, QuizExample, QuizLevelRange, QuizQuestion, QuizType } from "../types/quiz";
 import type { VocabularyEntry, VocabularySense } from "../types/vocabulary";
 import { isDue } from "../review/reviewScheduler";
 import { isWeak } from "../review/masteryCalculator";
@@ -78,8 +78,44 @@ function createPhraseQuestion(seed: (typeof allPhraseCatalog)[number], index: nu
   const relatedEntry = entries.find((entry) => entry.lemma === seed.word); const meanings = { ...(phraseMeaningCatalog[seed.expression] ?? {}), ...(phraseMeaningExpansion[seed.expression] ?? {}), ...(phraseMeaningExpansion2[seed.expression] ?? {}), ...(phraseMeaningExpansion3[seed.expression] ?? {}), ...(phraseMeaningExpansion4[seed.expression] ?? {}), ...(phraseMeaningExpansion5[seed.expression] ?? {}) }; const correctChoiceId = `phrase-choice-${seed.id}-correct`; const availableExamples = getPhraseExamples(seed); const selectedExample = pick(availableExamples);
   return { id: `phrase-${seed.id}-${index}`, vocabularyId: relatedEntry?.id ?? seed.id, favoriteId: `phrase:${seed.id}`, senseId: relatedEntry?.senses[0]?.id, type: "collocation", skill: "collocation", prompt: selectedExample.prompt ?? seed.prompt, choices: seed.choices.map((choice, choiceIndex) => ({ id: choice.text === seed.answer ? correctChoiceId : `phrase-choice-${seed.id}-${choiceIndex}`, text: choice.text, meaningJa: meanings[choice.text] ?? choice.meaningJa })), correctChoiceId, explanation: selectedExample.japanese, details: { word: seed.expression, meaningJa: seed.meaningJa, definitionEn: seed.definitionEn, exampleEnglish: selectedExample.english, exampleJapanese: selectedExample.japanese, examples: availableExamples.map(({ english, japanese }) => ({ english, japanese })) } };
 }
-function eligibleEntries(entries: VocabularyEntry[], mode: QuizMode, history: LearningHistory = {}, level?: number): VocabularyEntry[] { const byLevel = entries.filter((entry) => level === undefined || entry.level === level); const filtered = byLevel.filter((entry) => { const state = history[entry.id]; if (mode === "new") return !state?.seenCount; if (mode === "review") return Boolean(state && isDue(state)); if (mode === "mistakes") return Boolean(state?.wrongCount); if (mode === "weak") return Boolean(state && isWeak(state)); return true; }); return filtered.length ? filtered : byLevel; }
-export function generateQuizQuestions(entries: VocabularyEntry[], options: { type: QuizType; count: number; mode?: QuizMode; history?: LearningHistory; level?: number }): QuizQuestion[] { const pool = shuffle(eligibleEntries(entries, options.mode ?? "all", options.history, options.level)); if (!pool.length || options.count <= 0) return []; const phrasePool = shuffle(allPhraseCatalog); let phraseIndex = 0; return Array.from({ length: options.count }, (_, index) => { const entry = pool[index % pool.length]; const type = options.type === "mixed" ? mixedTypes[index % mixedTypes.length] : options.type; if (type === "collocation") { const seed = phrasePool[phraseIndex % phrasePool.length]; phraseIndex += 1; return createPhraseQuestion(seed, index, entries); } return createWordQuestion(entry, entries, type, index); }); }
+function eligibleEntries(entries: VocabularyEntry[], mode: QuizMode, history: LearningHistory = {}, range: QuizLevelRange): VocabularyEntry[] {
+  const byLevel = entries.filter((entry) => entry.level >= range.min && entry.level <= range.max);
+  const filtered = byLevel.filter((entry) => {
+    const state = history[entry.id];
+    if (mode === "new") return !state?.seenCount;
+    if (mode === "review") return Boolean(state && isDue(state));
+    if (mode === "mistakes") return Boolean(state?.wrongCount);
+    if (mode === "weak") return Boolean(state && isWeak(state));
+    return true;
+  });
+  return filtered.length ? filtered : byLevel;
+}
+
+export function generateQuizQuestions(entries: VocabularyEntry[], options: { type: QuizType; count: number; mode?: QuizMode; history?: LearningHistory; level?: number; levelRange?: QuizLevelRange }): QuizQuestion[] {
+  if (options.count <= 0) return [];
+  const range = options.levelRange ?? (options.level === undefined ? { min: 1, max: 8 } : { min: options.level, max: options.level });
+  const pool = shuffle(eligibleEntries(entries, options.mode ?? "all", options.history, range));
+  const phrasePool = shuffle(allPhraseCatalog.filter((seed) => seed.level >= range.min && seed.level <= range.max));
+  if (options.type === "collocation") {
+    if (!phrasePool.length) return [];
+    return Array.from({ length: options.count }, (_, index) => createPhraseQuestion(phrasePool[index % phrasePool.length], index, entries));
+  }
+  if (options.type !== "mixed") {
+    if (!pool.length) return [];
+    return Array.from({ length: options.count }, (_, index) => createWordQuestion(pool[index % pool.length], entries, options.type as QuestionType, index));
+  }
+
+  const availableTypes = mixedTypes.filter((type) => type === "collocation" ? phrasePool.length > 0 : pool.length > 0);
+  if (!availableTypes.length) return [];
+  let wordIndex = 0;
+  let phraseIndex = 0;
+  return Array.from({ length: options.count }, (_, index) => {
+    const type = availableTypes[index % availableTypes.length];
+    if (type === "collocation") return createPhraseQuestion(phrasePool[phraseIndex++ % phrasePool.length], index, entries);
+    const entry = pool[wordIndex++ % pool.length];
+    return createWordQuestion(entry, entries, type, index);
+  });
+}
 export function validateQuizQuestion(question: QuizQuestion): boolean { const choiceIds = new Set(question.choices.map((choice) => choice.id)); return question.choices.length === 4 && choiceIds.size === 4 && question.choices.some((choice) => choice.id === question.correctChoiceId) && Boolean(question.prompt.trim()); }
 export type { QuizChoice };
 

@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import type { LearningHistory, QuizResult } from "../types/learning";
-import type { QuizQuestion, QuizType } from "../types/quiz";
+import type { QuizDifficulty, QuizQuestion, QuizType } from "../types/quiz";
 import type { VocabularyEntry } from "../types/vocabulary";
+import { allPhraseCatalog } from "../data/phraseCatalogAll";
 import { ProgressBar } from "../components/ProgressBar";
 import { QuizCard } from "../components/QuizCard";
 import { generateQuizQuestions, type QuizMode } from "../quiz/quizGenerator";
@@ -13,13 +14,22 @@ interface QuizPageProps {
   entries: VocabularyEntry[];
   history: LearningHistory;
   questionCount: number;
-  config: { type: QuizType; mode: QuizMode; level?: number };
+  config: { type: QuizType; mode: QuizMode; difficulty: QuizDifficulty };
   onAnswer: (result: QuizResult) => void;
   onExit: () => void;
   onConfigChange: (type: QuizType) => void;
+  onDifficultyChange: (difficulty: QuizDifficulty) => void;
 }
 
-export function QuizPage({ entries, history, questionCount, config, onAnswer, onExit, onConfigChange }: QuizPageProps) {
+const difficultyPresets: Record<QuizDifficulty["preset"], QuizDifficulty> = {
+  all: { preset: "all", minLevel: 1, maxLevel: 8 },
+  easy: { preset: "easy", minLevel: 1, maxLevel: 4 },
+  medium: { preset: "medium", minLevel: 3, maxLevel: 6 },
+  hard: { preset: "hard", minLevel: 5, maxLevel: 8 },
+  custom: { preset: "custom", minLevel: 1, maxLevel: 8 },
+};
+
+export function QuizPage({ entries, history, questionCount, config, onAnswer, onExit, onConfigChange, onDifficultyChange }: QuizPageProps) {
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedChoiceId, setSelectedChoiceId] = useState<string>();
@@ -30,16 +40,18 @@ export function QuizPage({ entries, history, questionCount, config, onAnswer, on
   const [favoriteGroups, setFavoriteGroups] = useState<FavoriteGroup[]>(() => getStoredFavoriteGroups());
 
   useEffect(() => {
-    setQuestions(generateQuizQuestions(entries, { ...config, count: questionCount, history }));
+    setQuestions(generateQuizQuestions(entries, { ...config, levelRange: { min: config.difficulty.minLevel, max: config.difficulty.maxLevel }, count: questionCount, history }));
     setCurrentIndex(0);
     setSelectedChoiceId(undefined);
     setFinished(false);
     setScore(0);
     setAnswers({});
     setStartedAt(Date.now());
-  }, [entries, questionCount, config.type, config.mode, config.level]);
+  }, [entries, questionCount, config.type, config.mode, config.difficulty.preset, config.difficulty.minLevel, config.difficulty.maxLevel]);
 
   const question = questions[currentIndex];
+  const eligibleWordCount = entries.filter((entry) => entry.level >= config.difficulty.minLevel && entry.level <= config.difficulty.maxLevel).length;
+  const eligiblePhraseCount = allPhraseCatalog.filter((seed) => seed.level >= config.difficulty.minLevel && seed.level <= config.difficulty.maxLevel).length;
 
   const handleSelect = (choice: { id: string }) => {
     if (!question || selectedChoiceId) return;
@@ -69,7 +81,7 @@ export function QuizPage({ entries, history, questionCount, config, onAnswer, on
   };
 
   const restart = () => {
-    setQuestions(generateQuizQuestions(entries, { ...config, count: questionCount, history }));
+    setQuestions(generateQuizQuestions(entries, { ...config, levelRange: { min: config.difficulty.minLevel, max: config.difficulty.maxLevel }, count: questionCount, history }));
     setCurrentIndex(0);
     setSelectedChoiceId(undefined);
     setFinished(false);
@@ -175,6 +187,30 @@ export function QuizPage({ entries, history, questionCount, config, onAnswer, on
           <button className={config.type === "collocation" ? "active" : ""} onClick={() => onConfigChange("collocation")}>語句</button>
         </div>
       </div>
+      <section className="quiz-filter-panel" aria-label="難易度設定">
+        <label className="quiz-difficulty-select">
+          <span>難易度</span>
+          <select value={config.difficulty.preset} onChange={(event) => onDifficultyChange(difficultyPresets[event.target.value as QuizDifficulty["preset"]])}>
+            <option value="all">すべて（レベル1〜8）</option>
+            <option value="easy">Easy（レベル1〜4）</option>
+            <option value="medium">Medium（レベル3〜6）</option>
+            <option value="hard">Hard（レベル5〜8）</option>
+            <option value="custom">カスタム範囲</option>
+          </select>
+        </label>
+        {config.difficulty.preset === "custom" && <div className="quiz-level-range">
+          <label>レベル <select aria-label="最低レベル" value={config.difficulty.minLevel} onChange={(event) => {
+            const minLevel = Number(event.target.value);
+            onDifficultyChange({ ...config.difficulty, minLevel, maxLevel: Math.max(minLevel, config.difficulty.maxLevel) });
+          }}>{Array.from({ length: 8 }, (_, index) => <option key={index + 1} value={index + 1}>{index + 1}</option>)}</select></label>
+          <span>〜</span>
+          <label><span className="sr-only">最高レベル</span><select aria-label="最高レベル" value={config.difficulty.maxLevel} onChange={(event) => {
+            const maxLevel = Number(event.target.value);
+            onDifficultyChange({ ...config.difficulty, maxLevel, minLevel: Math.min(config.difficulty.minLevel, maxLevel) });
+          }}>{Array.from({ length: 8 }, (_, index) => <option key={index + 1} value={index + 1}>{index + 1}</option>)}</select></label>
+        </div>}
+        <p>対象: 単語 {eligibleWordCount.toLocaleString()} 語 / 語句 {eligiblePhraseCount.toLocaleString()} 件。難易度を変えると問題セットを作り直します。語句のレベルは学習目安です。</p>
+      </section>
       {question ? (
         <>
           <div className="quiz-progress-row"><span>QUESTION <strong>{String(currentIndex + 1).padStart(2, "0")}</strong> / {String(questions.length).padStart(2, "0")}</span><span>{score} correct</span></div>
@@ -183,7 +219,7 @@ export function QuizPage({ entries, history, questionCount, config, onAnswer, on
           {selectedChoiceId && <div className="quiz-next-wrap"><button className="primary-button" onClick={next}>{currentIndex + 1 === questions.length ? "結果を見る" : "次の問題へ"} <span>→</span></button></div>}
         </>
       ) : (
-        <div className="empty-state"><span>◌</span><h2>出題できる単語がありません</h2><p>辞書を確認したり、条件を変更してみてください。</p></div>
+        <div className="empty-state"><span>◌</span><h2>この範囲で出題できる問題がありません</h2><p>難易度の範囲を広げるか、別の問題形式を選んでください。</p></div>
       )}
     </div>
   );

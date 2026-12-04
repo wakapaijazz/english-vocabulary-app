@@ -1,6 +1,18 @@
 import type { SkillKey } from "../types/learning";
 
 export type QuizType = "mixed" | "en-to-ja" | "ja-to-en" | "en-to-en" | "cloze" | "collocation";
+export type QuizDifficultyPreset = "all" | "easy" | "medium" | "hard" | "custom";
+
+export interface QuizDifficulty {
+  preset: QuizDifficultyPreset;
+  minLevel: number;
+  maxLevel: number;
+}
+
+export interface QuizLevelRange {
+  min: number;
+  max: number;
+}
 
 export interface QuizChoice {
   id: string;

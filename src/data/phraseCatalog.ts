@@ -5,6 +5,7 @@ export interface PhraseChoiceSeed {
 
 export interface PhraseQuestionSeed {
   id: string;
+  level?: number;
   expression: string;
   word: string;
   prompt: string;

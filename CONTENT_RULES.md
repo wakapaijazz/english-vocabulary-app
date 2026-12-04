@@ -187,6 +187,15 @@
 - Word choices use the same primary part of speech as the answer whenever at least four candidates exist. If a rare part of speech has fewer candidates, use a reviewed fallback; never mechanically inflect nouns or adjectives into invalid forms such as `absurded`.
 - Cloze choices must be substituted into the actual sentence and checked for grammar, collocation, meaning, tense, voice, article, and preposition. One valid answer only.
 
+## Quiz difficulty filtering
+
+- The quiz offers these inclusive vocabulary-level ranges: All = 1–8, Easy = 1–4, Medium = 3–6, Hard = 5–8, and a user-defined range from level 1 through 8. The preset boundaries are fixed and visible in the UI.
+- Difficulty applies to the correct vocabulary item in every word-question format and to the phrase being asked in phrase questions. Mixed quizzes include only question formats that have eligible content in the selected range; a range with no eligible item produces an empty-state message instead of silently widening the range.
+- For word questions, review modes may fall back to all words inside the selected level range if no word matches the review status. They must never fall back outside the chosen range. Phrase questions use the selected level range; phrase review scheduling is separate from the word-level review filter.
+- Each phrase question must carry a level from 1 to 8 before it can participate in difficulty filtering. Until each phrase receives an individually reviewed level, the current 300 phrases use explicit approximate ID cohorts in `phraseLevelCatalog.ts`: p001–p150 = Level 4; p151–p180 = Level 5; p181–p200 = Level 6; p201–p225 = Level 5; p226–p250 = Level 6; p251–p290 = Level 5; p291–p300 = Level 6. These are learning estimates, not official exam classifications.
+- When adding phrases, assign and review the level for each item. Do not extend a numeric ID cohort by assumption; update the mapping and check that every catalog ID has exactly one level. Prefer storing per-item levels directly in phrase data once the catalog is next substantially revised.
+- The counts displayed beside the difficulty control report eligible answer items (words and phrases) for that range. Distractors may be drawn from the wider dictionary so that each question can retain four plausible choices; this does not change the level assigned to the correct answer.
+
 ## 9. クイズ結果レビュー
 
 - デフォルトの1セット（10問）を最後まで解き終えたら、出題順を保った全問題を回答結果・正解・解説付きで一覧表示する。
